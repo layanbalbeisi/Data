@@ -1,5 +1,3 @@
-
-
 import os
 
 import pandas as pd
@@ -7,15 +5,11 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(HERE, "opensooq_clean.csv")
 
-MIN_LISTINGS = 3              
+MIN_LISTINGS = 3              # أقل عدد إعلانات نعتمد عليه
 YEAR_TOLERANCES = [(0, "نفس السنة"), (1, "سنة قريبة (±1)"), (3, "سنة قريبة (±3)")]
 
+# افتراضات (مش من الداتا إلا إذا مذكور غير هيك)
 DEFAULT_MILEAGE_JOD_PER_10K = 150   # تقريب من الداتا (وسيط تأثير الكيلومترات)
-DEFAULT_ACCIDENT_DISCOUNTS = {       # افتراضات، مش من الداتا
-    "سليمة": 0.00,
-    "حادث بسيط": 0.05,
-    "حادث كبير": 0.15,
-}
 DEFAULT_TOLERANCE_OK = 0.10          # ضمن 10% = مناسب
 DEFAULT_TOLERANCE_NOTE = 0.20        # بين 10% و20% = مقبول مع ملاحظة
 
@@ -30,6 +24,7 @@ def load_data(path=DATA_PATH):
 
 
 def find_reference(df, make, base_model, year):
+    """يرجع (الإعلانات المرجعية، وصف مستوى التطابق) أو (None، سبب)."""
     same_model = df[(df["make"] == make.lower()) & (df["base_model"] == base_model.upper())]
     for tol, label in YEAR_TOLERANCES:
         ref = same_model[(same_model["year"] - year).abs() <= tol]
@@ -39,12 +34,11 @@ def find_reference(df, make, base_model, year):
 
 
 def estimate_value(ref, km=None, is_new=True,
-                   mileage_rate=DEFAULT_MILEAGE_JOD_PER_10K,
-                   accident="سليمة", accident_discounts=None):
-    accident_discounts = accident_discounts or DEFAULT_ACCIDENT_DISCOUNTS
-
+                   mileage_rate=DEFAULT_MILEAGE_JOD_PER_10K):
+    """يرجع قاموس فيه الحد الأدنى والوسيط والحد الأعلى بعد تعديل الكيلومترات."""
     p25, median, p75 = ref["price_jod"].quantile([0.25, 0.5, 0.75])
 
+    # تعديل الكيلومترات: كل 10,000 كم زيادة عن وسيط المستعمل بتنقص السعر
     km_adj = 0.0
     if not is_new and km is not None:
         used = ref[ref["is_new"] == 0]["mileage_km"].dropna()
@@ -52,10 +46,8 @@ def estimate_value(ref, km=None, is_new=True,
             ref_km = used.median()
             km_adj = -((km - ref_km) / 10000) * mileage_rate
 
-    accident_factor = 1 - accident_discounts.get(accident, 0.0)
-
     def adjust(v):
-        return max(0, (v + km_adj) * accident_factor)
+        return max(0, v + km_adj)
 
     return {
         "low": adjust(p25),
@@ -63,12 +55,12 @@ def estimate_value(ref, km=None, is_new=True,
         "high": adjust(p75),
         "n": len(ref),
         "km_adjustment": km_adj,
-        "accident_factor": accident_factor,
     }
 
 
 def verdict(amount, estimated_median,
             ok=DEFAULT_TOLERANCE_OK, note=DEFAULT_TOLERANCE_NOTE):
+    """يقيّم المبلغ اللي المستخدم بيدخله مقابل الوسيط."""
     if estimated_median <= 0:
         return "ما قدرنا نقيّم", "gray"
     diff = (amount - estimated_median) / estimated_median
