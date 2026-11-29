@@ -1,7 +1,6 @@
 import streamlit as st
 
 from valuation import (
-    DEFAULT_ACCIDENT_DISCOUNTS,
     DEFAULT_MILEAGE_JOD_PER_10K,
     estimate_value,
     find_reference,
@@ -25,16 +24,6 @@ with st.sidebar:
         "خسارة السعر لكل 10,000 كم (دينار)",
         min_value=0, max_value=500, value=DEFAULT_MILEAGE_JOD_PER_10K, step=10,
     )
-    st.subheader("نسبة خصم الحادث")
-    st.caption("هاي افتراضات من عندنا، مش من الداتا.")
-    accident_discounts = {}
-    for label, default in DEFAULT_ACCIDENT_DISCOUNTS.items():
-        if label == "سليمة":
-            accident_discounts[label] = 0.0
-            continue
-        accident_discounts[label] = st.slider(
-            label, min_value=0.0, max_value=0.5, value=default, step=0.01,
-        )
 
 # ---------- مدخلات المستخدم ----------
 makes = sorted(df["make"].unique())
@@ -52,10 +41,8 @@ with col2:
 
 is_new = condition == "جديدة"
 km = None
-accident = "سليمة"
 if not is_new:
     km = st.number_input("الكيلومترات", min_value=0, max_value=1_000_000, value=50000, step=1000)
-    accident = st.selectbox("حالة الحادث", list(accident_discounts.keys()))
 
 amount = st.number_input("المبلغ اللي بدك تدخله (دينار)", min_value=0, value=20000, step=500)
 
@@ -67,7 +54,6 @@ if st.button("احسب", type="primary"):
         est = estimate_value(
             ref, km=km, is_new=is_new,
             mileage_rate=mileage_rate,
-            accident=accident, accident_discounts=accident_discounts,
         )
         st.subheader("النتيجة")
         st.caption(f"مستوى التطابق: {match_note} · عدد الإعلانات المرجعية: {est['n']}")
@@ -89,6 +75,5 @@ if st.button("احسب", type="primary"):
 
         with st.expander("تفاصيل الحساب"):
             st.write(f"تعديل الكيلومترات: {est['km_adjustment']:,.0f} JOD")
-            st.write(f"معامل الحادث: {est['accident_factor']:.2f}")
             listings = ref[["base_model", "year", "price_jod", "mileage_km", "is_new", "trim"]]
             st.dataframe(listings.sort_values("price_jod"))
