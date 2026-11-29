@@ -1,0 +1,772 @@
+listing_id,url,make,model_raw,base_model,trim,year,price_jod,mileage_km,is_new,body_type,transmission,engine_size_cc,city
+290043708,https://jo.opensooq.com/en/search/290043708,jetour,G700,G700,,2026,40000.0,0.0,1,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290610640,https://jo.opensooq.com/en/search/290610640,jetour,G700,G700,,2026,49950.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290043728,https://jo.opensooq.com/en/search/290043728,jetour,G700,G700,,2026,46000.0,0.0,1,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290276496,https://jo.opensooq.com/en/search/290276496,jetour,G700,G700,,2026,43900.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290463980,https://jo.opensooq.com/en/search/290463980,jetour,G700,G700,,2026,52000.0,88.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290078316,https://jo.opensooq.com/en/search/290078316,jetour,G700,G700,,2026,4710.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289505862,https://jo.opensooq.com/en/search/289505862,jetour,G700,G700,,2026,48500.0,1500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290155150,https://jo.opensooq.com/en/search/290155150,jetour,G700,G700,,2026,39750.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+288402612,https://jo.opensooq.com/en/search/288402612,jetour,G700,G700,,2026,5300.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+288326960,https://jo.opensooq.com/en/search/288326960,jetour,G700,G700,,2026,40000.0,0.0,1,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290693634,https://jo.opensooq.com/en/search/290693634,toyota,Corolla Cross Standard,COROLLA CROSS,STANDARD,2021,17700.0,125000.0,0,SUV,Automatic,,Zarqa
+289785634,https://jo.opensooq.com/en/search/289785634,toyota,Corolla Cross Standard,COROLLA CROSS,STANDARD,2021,22700.0,100000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290724128,https://jo.opensooq.com/en/search/290724128,toyota,Corolla Cross LE,COROLLA CROSS,LE,2021,18000.0,61000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289927048,https://jo.opensooq.com/en/search/289927048,toyota,Corolla Cross XLE,COROLLA CROSS,XLE,2021,20000.0,89000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Aqaba
+290640634,https://jo.opensooq.com/en/search/290640634,toyota,Corolla Cross GLI,COROLLA CROSS,GLI,2021,21000.0,61000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289661992,https://jo.opensooq.com/en/search/289661992,toyota,Highlander Limited,HIGHLANDER,LIMITED,2021,24950.0,62000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290653818,https://jo.opensooq.com/en/search/290653818,byd,Seal,SEAL,,2027,18100.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289344788,https://jo.opensooq.com/en/search/289344788,byd,Seal,SEAL,,2027,18500.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290718620,https://jo.opensooq.com/en/search/290718620,byd,Seal,SEAL,,2027,22700.0,900.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290687678,https://jo.opensooq.com/en/search/290687678,byd,Seal,SEAL,,2027,18300.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289494750,https://jo.opensooq.com/en/search/289494750,byd,Seal,SEAL,,2027,18500.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290187082,https://jo.opensooq.com/en/search/290187082,mercedes-benz,GLB-Class GLB 250,GLB-CLASS,GLB 250,2020,35000.0,44000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+289704232,https://jo.opensooq.com/en/search/289704232,bestune,B70,B70,,2023,10900.0,74000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290611032,https://jo.opensooq.com/en/search/290611032,byd,Leopard 7,LEOPARD,7,2027,38900.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290312336,https://jo.opensooq.com/en/search/290312336,byd,Leopard 7,LEOPARD,7,2027,38900.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290541114,https://jo.opensooq.com/en/search/290541114,byd,Leopard 7,LEOPARD,7,2027,37500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290735922,https://jo.opensooq.com/en/search/290735922,byd,Leopard 7,LEOPARD,7,2027,39800.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290233368,https://jo.opensooq.com/en/search/290233368,changan,Eado EV,EADO,EV,2027,18500.0,0.0,1,Sedan,Automatic,,Zarqa
+289986316,https://jo.opensooq.com/en/search/289986316,changan,Eado EV,EADO,EV,2027,18700.0,0.0,1,Sedan,Automatic,,Zarqa
+290053842,https://jo.opensooq.com/en/search/290053842,changan,Eado EV,EADO,EV,2027,18700.0,0.0,1,Sedan,Automatic,,Zarqa
+289986104,https://jo.opensooq.com/en/search/289986104,changan,Eado EV,EADO,EV,2027,18800.0,0.0,1,Sedan,Automatic,,Zarqa
+290738938,https://jo.opensooq.com/en/search/290738938,changan,Eado EV,EADO,EV,2027,18500.0,0.0,1,Sedan,Automatic,,Zarqa
+290735042,https://jo.opensooq.com/en/search/290735042,changan,Eado Basic,EADO,BASIC,2027,18550.0,0.0,1,Sedan,Automatic,,Irbid
+290722116,https://jo.opensooq.com/en/search/290722116,changan,Eado Basic,EADO,BASIC,2027,18200.0,0.0,1,Sedan,Automatic,,Zarqa
+289660702,https://jo.opensooq.com/en/search/289660702,hyundai,Tucson SE,TUCSON,SE,2023,19500.0,140000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290468574,https://jo.opensooq.com/en/search/290468574,kia,Forte GT,FORTE,GT,2022,13000.0,86000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290610530,https://jo.opensooq.com/en/search/290610530,byd,Qin,QIN,,2026,17750.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290252988,https://jo.opensooq.com/en/search/290252988,byd,Qin Plus,QIN,PLUS,2026,15800.0,20000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+287163272,https://jo.opensooq.com/en/search/287163272,land rover,Range Rover Sport HSE Dynamic,RANGE ROVER,SPORT HSE DYNAMIC,2020,45000.0,117000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289422798,https://jo.opensooq.com/en/search/289422798,land rover,Range Rover HSE,RANGE ROVER,HSE,2020,52000.0,58000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290739416,https://jo.opensooq.com/en/search/290739416,land rover,Range Rover Vogue,RANGE ROVER,VOGUE,2020,47500.0,60000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289686388,https://jo.opensooq.com/en/search/289686388,land rover,Range Rover Sport HSE,RANGE ROVER,SPORT HSE,2020,43000.0,76000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290728812,https://jo.opensooq.com/en/search/290728812,land rover,Range Rover Sport HSE,RANGE ROVER,SPORT HSE,2020,41900.0,108000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290502660,https://jo.opensooq.com/en/search/290502660,land rover,Range Rover HSE,RANGE ROVER,HSE,2020,45000.0,155000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290638358,https://jo.opensooq.com/en/search/290638358,land rover,Range Rover SV Autobiography,RANGE ROVER,SV AUTOBIOGRAPHY,2020,52500.0,131000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290701550,https://jo.opensooq.com/en/search/290701550,land rover,Range Rover Evoque Autobiography,RANGE ROVER,EVOQUE AUTOBIOGRAPHY,2020,54000.0,68000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290498922,https://jo.opensooq.com/en/search/290498922,land rover,Range Rover HSE,RANGE ROVER,HSE,2020,50000.0,63000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290404132,https://jo.opensooq.com/en/search/290404132,land rover,Range Rover HSE,RANGE ROVER,HSE,2020,50900.0,85000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289918218,https://jo.opensooq.com/en/search/289918218,land rover,Range Rover Velar Dynamic SE,RANGE ROVER,VELAR DYNAMIC SE,2020,31500.0,99000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290419224,https://jo.opensooq.com/en/search/290419224,kia,K3 Standard,K3,STANDARD,2022,13800.0,175000.0,0,Sedan,Automatic,,Amman
+290694308,https://jo.opensooq.com/en/search/290694308,kia,K3 GT,K3,GT,2022,14000.0,116000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Aqaba
+290279778,https://jo.opensooq.com/en/search/290279778,honda,Accord Touring,ACCORD,TOURING,2022,12900.0,200000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290277444,https://jo.opensooq.com/en/search/290277444,honda,Accord Sport,ACCORD,SPORT,2022,19900.0,160000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290702760,https://jo.opensooq.com/en/search/290702760,honda,Accord EX-L,ACCORD,EX-L,2022,18500.0,240000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Salt
+290203992,https://jo.opensooq.com/en/search/290203992,honda,CR-V Touring,CR-V,TOURING,2022,18500.0,64000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+288925620,https://jo.opensooq.com/en/search/288925620,honda,CR-V EX-L,CR-V,EX-L,2022,26500.0,50000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289900368,https://jo.opensooq.com/en/search/289900368,toyota,Corolla Cross XLE,COROLLA CROSS,XLE,2024,23000.0,30.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289894946,https://jo.opensooq.com/en/search/289894946,toyota,Corolla Cross XLE,COROLLA CROSS,XLE,2024,24300.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290684026,https://jo.opensooq.com/en/search/290684026,toyota,Corolla Cross Standard,COROLLA CROSS,STANDARD,2024,21000.0,67000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289696132,https://jo.opensooq.com/en/search/289696132,baic,EU Series EU5,EU,SERIES EU5,2024,15900.0,79000.0,0,Sedan,Automatic,,Amman
+289900248,https://jo.opensooq.com/en/search/289900248,ford,Mach-E Premium,MACH-E,PREMIUM,2022,31000.0,10.0,0,Coupe,Automatic,,Amman
+290278906,https://jo.opensooq.com/en/search/290278906,deepal,G318 Platinum,G318,PLATINUM,2027,36500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290332118,https://jo.opensooq.com/en/search/290332118,deepal,G318 Platinum,G318,PLATINUM,2027,34900.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290608856,https://jo.opensooq.com/en/search/290608856,kia,Picanto LX,PICANTO,LX,2023,9800.0,85000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Zarqa
+287876090,https://jo.opensooq.com/en/search/287876090,kia,Picanto GT-Line,PICANTO,GT-LINE,2023,11999.0,79000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Zarqa
+289734670,https://jo.opensooq.com/en/search/289734670,kia,EV5 Long Range,EV5,LONG RANGE,2023,26000.0,0.0,1,SUV,Automatic,,Zarqa
+290192776,https://jo.opensooq.com/en/search/290192776,mercedes-benz,E-Class E 200,E-CLASS,E 200,2020,34000.0,114000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290600672,https://jo.opensooq.com/en/search/290600672,mercedes-benz,E-Class E 200,E-CLASS,E 200,2020,29000.0,130000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289920924,https://jo.opensooq.com/en/search/289920924,mercedes-benz,E-Class E 200,E-CLASS,E 200,2020,31750.0,57000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290305504,https://jo.opensooq.com/en/search/290305504,mercedes-benz,E-Class E 200,E-CLASS,E 200,2020,29850.0,159000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290727278,https://jo.opensooq.com/en/search/290727278,mercedes-benz,E-Class E 350,E-CLASS,E 350,2020,40000.0,10000.0,0,Sedan,Automatic,"4,000 - 4,999 cc",Irbid
+290075128,https://jo.opensooq.com/en/search/290075128,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2022,25750.0,39000.0,0,SUV,Automatic,,Amman
+290720504,https://jo.opensooq.com/en/search/290720504,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2022,24700.0,90000.0,0,SUV,Automatic,,Amman
+290255114,https://jo.opensooq.com/en/search/290255114,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2022,26650.0,60000.0,0,SUV,Automatic,,Zarqa
+290491474,https://jo.opensooq.com/en/search/290491474,volkswagen,ID 6 ID.6 Crozz Pure+,ID 6,ID.6 CROZZ PURE+,2022,22950.0,99000.0,0,SUV,Automatic,,Amman
+290729874,https://jo.opensooq.com/en/search/290729874,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2022,26500.0,59000.0,0,SUV,Automatic,,Amman
+290614864,https://jo.opensooq.com/en/search/290614864,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2022,25700.0,45000.0,0,SUV,Automatic,,Amman
+290714410,https://jo.opensooq.com/en/search/290714410,volkswagen,ID 6 ID.6 Crozz Pure+,ID 6,ID.6 CROZZ PURE+,2022,24500.0,136000.0,0,SUV,Automatic,,Zarqa
+290698350,https://jo.opensooq.com/en/search/290698350,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2022,26000.0,78000.0,0,SUV,Automatic,,Irbid
+290677942,https://jo.opensooq.com/en/search/290677942,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2022,26500.0,75000.0,0,SUV,Automatic,,Amman
+290636646,https://jo.opensooq.com/en/search/290636646,volkswagen,ID 6 ID.6 Crozz Pure+,ID 6,ID.6 CROZZ PURE+,2022,25000.0,95000.0,0,SUV,Automatic,,Amman
+289801880,https://jo.opensooq.com/en/search/289801880,toyota,Corolla XLE,COROLLA,XLE,2022,13000.0,74500.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290599018,https://jo.opensooq.com/en/search/290599018,toyota,Corolla Hybrid,COROLLA,HYBRID,2022,16300.0,108000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290350384,https://jo.opensooq.com/en/search/290350384,toyota,Corolla XLE,COROLLA,XLE,2022,12250.0,70000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290643150,https://jo.opensooq.com/en/search/290643150,toyota,Corolla LE,COROLLA,LE,2022,16950.0,16950.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290496098,https://jo.opensooq.com/en/search/290496098,toyota,Corolla XLE,COROLLA,XLE,2022,15800.0,80000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289395400,https://jo.opensooq.com/en/search/289395400,toyota,Corolla Hybrid,COROLLA,HYBRID,2022,16200.0,78000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290722258,https://jo.opensooq.com/en/search/290722258,toyota,Corolla Hybrid,COROLLA,HYBRID,2022,16300.0,100542.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290717604,https://jo.opensooq.com/en/search/290717604,toyota,Corolla Limited,COROLLA,LIMITED,2022,16950.0,126000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290687914,https://jo.opensooq.com/en/search/290687914,toyota,Corolla Hybrid,COROLLA,HYBRID,2022,15400.0,150000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290550680,https://jo.opensooq.com/en/search/290550680,toyota,Camry LE,CAMRY,LE,2026,29900.0,3000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290632858,https://jo.opensooq.com/en/search/290632858,toyota,Camry E Plus HEV,CAMRY,E PLUS HEV,2026,30000.0,2000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+289445276,https://jo.opensooq.com/en/search/289445276,toyota,Camry GLE,CAMRY,GLE,2026,33500.0,7000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290731602,https://jo.opensooq.com/en/search/290731602,toyota,Camry LE HEV,CAMRY,LE HEV,2026,29999.0,18500.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290075398,https://jo.opensooq.com/en/search/290075398,bmw,iX Series iX1,IX,SERIES IX1,2024,33000.0,27000.0,0,SUV,Automatic,,Amman
+290679688,https://jo.opensooq.com/en/search/290679688,bmw,iX Series iX1,IX,SERIES IX1,2024,34500.0,15000.0,0,SUV,Automatic,,Amman
+290539506,https://jo.opensooq.com/en/search/290539506,land rover,Defender 90 X-Dynamic,DEFENDER,90 X-DYNAMIC,2021,45000.0,80000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290607286,https://jo.opensooq.com/en/search/290607286,mercedes-benz,E-Class E 200,E-CLASS,E 200,2021,42500.0,29000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289620892,https://jo.opensooq.com/en/search/289620892,mercedes-benz,E-Class E 200,E-CLASS,E 200,2021,37000.0,90000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290069660,https://jo.opensooq.com/en/search/290069660,mercedes-benz,E-Class E 350,E-CLASS,E 350,2021,39500.0,113000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+288370924,https://jo.opensooq.com/en/search/288370924,mercedes-benz,E-Class E 200,E-CLASS,E 200,2021,40400.0,88000.0,0,Coupe,Automatic,"2,000 - 2,999 cc",Amman
+289787308,https://jo.opensooq.com/en/search/289787308,mercedes-benz,E-Class E 200,E-CLASS,E 200,2021,34800.0,77000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290700818,https://jo.opensooq.com/en/search/290700818,mercedes-benz,E-Class E 350,E-CLASS,E 350,2021,43000.0,80000.0,0,Sedan,Automatic,0 - 499 cc,Irbid
+290684846,https://jo.opensooq.com/en/search/290684846,mercedes-benz,E-Class E 200,E-CLASS,E 200,2021,43500.0,38000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290662446,https://jo.opensooq.com/en/search/290662446,mercedes-benz,E-Class E 350,E-CLASS,E 350,2021,43000.0,98000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290656654,https://jo.opensooq.com/en/search/290656654,mercedes-benz,E-Class E 200,E-CLASS,E 200,2021,46500.0,30.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290607280,https://jo.opensooq.com/en/search/290607280,hyundai,Ioniq Standard,IONIQ,STANDARD,2020,13500.0,150000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289704564,https://jo.opensooq.com/en/search/289704564,hyundai,Ioniq Standard,IONIQ,STANDARD,2020,13500.0,170000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+290707906,https://jo.opensooq.com/en/search/290707906,hyundai,Ioniq Standard,IONIQ,STANDARD,2020,15600.0,62000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290643850,https://jo.opensooq.com/en/search/290643850,hyundai,Ioniq Standard,IONIQ,STANDARD,2020,12000.0,113000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290737814,https://jo.opensooq.com/en/search/290737814,geely,Azkarra,AZKARRA,,2023,15700.0,40000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290415216,https://jo.opensooq.com/en/search/290415216,land rover,Range Rover Sport SE Plus,RANGE ROVER,SPORT SE PLUS,2023,99000.0,24000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290646654,https://jo.opensooq.com/en/search/290646654,land rover,Range Rover Vogue,RANGE ROVER,VOGUE,2023,94900.0,70000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290372458,https://jo.opensooq.com/en/search/290372458,land rover,Range Rover Vogue,RANGE ROVER,VOGUE,2023,97000.0,40000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+287187500,https://jo.opensooq.com/en/search/287187500,land rover,Range Rover Sport Standard,RANGE ROVER,SPORT STANDARD,2023,75999.0,60000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+287940576,https://jo.opensooq.com/en/search/287940576,land rover,Range Rover Sport Standard,RANGE ROVER,SPORT STANDARD,2023,78000.0,20000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+289367820,https://jo.opensooq.com/en/search/289367820,kia,EV6 Light RWD,EV6,LIGHT RWD,2024,24300.0,124000.0,0,SUV,Automatic,,Zarqa
+290687476,https://jo.opensooq.com/en/search/290687476,kia,EV6 Wind RWD,EV6,WIND RWD,2024,24250.0,53000.0,0,SUV,Automatic,,Amman
+290275616,https://jo.opensooq.com/en/search/290275616,byd,Other,OTHER,,2027,3950.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290712660,https://jo.opensooq.com/en/search/290712660,byd,Other,OTHER,,2027,37750.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289638030,https://jo.opensooq.com/en/search/289638030,toyota,Camry XSE,CAMRY,XSE,2022,22400.0,170.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+290167634,https://jo.opensooq.com/en/search/290167634,toyota,Camry LE,CAMRY,LE,2022,4000.0,69000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290605324,https://jo.opensooq.com/en/search/290605324,avatr,07,07,,2027,36500.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+289895964,https://jo.opensooq.com/en/search/289895964,toyota,Yaris SE,YARIS,SE,2023,11800.0,57000.0,0,Sedan,Automatic,,Amman
+290274418,https://jo.opensooq.com/en/search/290274418,toyota,Yaris E,YARIS,E,2023,12900.0,29000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289809214,https://jo.opensooq.com/en/search/289809214,toyota,Yaris SE,YARIS,SE,2023,12250.0,78000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289557122,https://jo.opensooq.com/en/search/289557122,toyota,Yaris SE,YARIS,SE,2023,11900.0,91000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289798786,https://jo.opensooq.com/en/search/289798786,toyota,Yaris SE,YARIS,SE,2022,10500.0,90000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290559364,https://jo.opensooq.com/en/search/290559364,toyota,Yaris SE,YARIS,SE,2022,10400.0,89000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289921284,https://jo.opensooq.com/en/search/289921284,toyota,Yaris SE,YARIS,SE,2022,10400.0,30000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289890898,https://jo.opensooq.com/en/search/289890898,toyota,Yaris SE,YARIS,SE,2022,11000.0,68000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289798558,https://jo.opensooq.com/en/search/289798558,changan,Eado EV,EADO,EV,2026,18500.0,0.0,1,Sedan,Automatic,,Amman
+290673740,https://jo.opensooq.com/en/search/290673740,changan,Eado EV,EADO,EV,2026,55123.0,0.0,1,Sedan,Automatic,,Amman
+290673832,https://jo.opensooq.com/en/search/290673832,changan,Eado EV,EADO,EV,2026,55123.0,0.0,1,Sedan,Automatic,,Amman
+290108746,https://jo.opensooq.com/en/search/290108746,changan,Eado Eado Plus Sport,EADO,EADO PLUS SPORT,2026,3000.0,0.0,1,Sedan,Automatic,,Amman
+290601312,https://jo.opensooq.com/en/search/290601312,byd,E2,E2,,2024,17250.0,4600.0,0,HatchBack,Automatic,,Amman
+290681164,https://jo.opensooq.com/en/search/290681164,byd,E2,E2,,2024,15600.0,35000.0,0,HatchBack,Automatic,,Irbid
+290601938,https://jo.opensooq.com/en/search/290601938,toyota,bZ bZ4X,BZ,BZ4X,2023,22200.0,66.0,0,SUV,Automatic,,Irbid
+289923268,https://jo.opensooq.com/en/search/289923268,toyota,bZ bZ3X,BZ,BZ3X,2023,22500.0,12000.0,0,Sedan,Automatic,,Amman
+289024530,https://jo.opensooq.com/en/search/289024530,toyota,bZ bZ4X,BZ,BZ4X,2023,21000.0,50000.0,0,SUV,Automatic,,Amman
+289840244,https://jo.opensooq.com/en/search/289840244,toyota,bZ bZ4X,BZ,BZ4X,2023,22900.0,65000.0,0,SUV,Automatic,,Amman
+289910382,https://jo.opensooq.com/en/search/289910382,toyota,bZ bZ4X,BZ,BZ4X,2023,24300.0,46000.0,0,SUV,Automatic,,Amman
+289941624,https://jo.opensooq.com/en/search/289941624,lexus,ES ES 300,ES,ES 300,2023,24900.0,40000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290068144,https://jo.opensooq.com/en/search/290068144,lexus,ES ES 300,ES,ES 300,2023,25000.0,84000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290343754,https://jo.opensooq.com/en/search/290343754,lexus,ES ES 300,ES,ES 300,2023,25900.0,40000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290659590,https://jo.opensooq.com/en/search/290659590,lexus,ES ES 300,ES,ES 300,2023,25000.0,225000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+290324468,https://jo.opensooq.com/en/search/290324468,lexus,ES ES 300,ES,ES 300,2023,25950.0,44000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+289846944,https://jo.opensooq.com/en/search/289846944,mitsubishi,ASX GLX,ASX,GLX,2022,12200.0,71000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289399236,https://jo.opensooq.com/en/search/289399236,mitsubishi,ASX GLX,ASX,GLX,2022,12200.0,65000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289894674,https://jo.opensooq.com/en/search/289894674,toyota,RAV 4 XLE,RAV 4,XLE,2023,24500.0,38000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290126534,https://jo.opensooq.com/en/search/290126534,toyota,RAV 4 XLE,RAV 4,XLE,2023,27700.0,190000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+289873124,https://jo.opensooq.com/en/search/289873124,toyota,C-HR GX,C-HR,GX,2022,19000.0,100000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Zarqa
+290676240,https://jo.opensooq.com/en/search/290676240,toyota,C-HR Core,C-HR,CORE,2022,18000.0,80000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290574556,https://jo.opensooq.com/en/search/290574556,byd,Destroyer 05,DESTROYER,05,2025,16200.0,29000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290684784,https://jo.opensooq.com/en/search/290684784,byd,Destroyer 05,DESTROYER,05,2025,16100.0,17000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290555902,https://jo.opensooq.com/en/search/290555902,byd,Destroyer 05,DESTROYER,05,2025,16300.0,30000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290502464,https://jo.opensooq.com/en/search/290502464,byd,Destroyer 05,DESTROYER,05,2025,16300.0,20000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290334256,https://jo.opensooq.com/en/search/290334256,byd,Destroyer 05,DESTROYER,05,2025,16750.0,27000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290740020,https://jo.opensooq.com/en/search/290740020,byd,Destroyer 05,DESTROYER,05,2025,16000.0,22000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289989314,https://jo.opensooq.com/en/search/289989314,byd,Destroyer 05,DESTROYER,05,2025,16100.0,26000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290703840,https://jo.opensooq.com/en/search/290703840,byd,Destroyer 05,DESTROYER,05,2025,15750.0,50000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Ramtha
+289955960,https://jo.opensooq.com/en/search/289955960,byd,Destroyer 05,DESTROYER,05,2025,15500.0,15000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289839452,https://jo.opensooq.com/en/search/289839452,byd,Destroyer 05,DESTROYER,05,2025,16300.0,29000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290674768,https://jo.opensooq.com/en/search/290674768,byd,Destroyer 05,DESTROYER,05,2025,16200.0,12199.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290645202,https://jo.opensooq.com/en/search/290645202,byd,Destroyer 05,DESTROYER,05,2025,16550.0,15000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290642226,https://jo.opensooq.com/en/search/290642226,byd,Destroyer 05,DESTROYER,05,2025,16000.0,83384.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290017750,https://jo.opensooq.com/en/search/290017750,bmw,3 Series 330e,3,SERIES 330E,2021,28300.0,89000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290733628,https://jo.opensooq.com/en/search/290733628,byd,Song L,SONG L,,2024,28400.0,662.0,0,SUV,Automatic,,Amman
+290291388,https://jo.opensooq.com/en/search/290291388,byd,Song L,SONG L,,2024,13000.0,20000.0,0,SUV,Automatic,,Amman
+290722404,https://jo.opensooq.com/en/search/290722404,byd,Song L,SONG L,,2024,28500.0,18000.0,0,SUV,Automatic,,Amman
+289857246,https://jo.opensooq.com/en/search/289857246,byd,Song L,SONG L,,2024,27000.0,30000.0,0,SUV,Automatic,,Amman
+287620686,https://jo.opensooq.com/en/search/287620686,byd,Song L,SONG L,,2024,25000.0,26000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289893920,https://jo.opensooq.com/en/search/289893920,toyota,Corolla Hybrid,COROLLA,HYBRID,2023,17700.0,34000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289537548,https://jo.opensooq.com/en/search/289537548,toyota,Corolla XLI,COROLLA,XLI,2023,13300.0,50000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289796590,https://jo.opensooq.com/en/search/289796590,renault,Sandero,SANDERO,,2021,5800.0,80000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+289411382,https://jo.opensooq.com/en/search/289411382,renault,Sandero,SANDERO,,2021,6000.0,89000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+290271956,https://jo.opensooq.com/en/search/290271956,bmw,7 Series 735,7,SERIES 735,2023,69000.0,103000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+289578284,https://jo.opensooq.com/en/search/289578284,bmw,7 Series 735,7,SERIES 735,2023,77000.0,70000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+289708076,https://jo.opensooq.com/en/search/289708076,bmw,7 Series i7 xDrive60,7,SERIES I7 XDRIVE60,2023,79000.0,25500.0,0,Sedan,Automatic,,Amman
+290244006,https://jo.opensooq.com/en/search/290244006,byd,Song Plus,SONG PLUS,,2026,25400.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+290400554,https://jo.opensooq.com/en/search/290400554,byd,Song Plus,SONG PLUS,,2026,25250.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290727416,https://jo.opensooq.com/en/search/290727416,byd,Song Plus,SONG PLUS,,2026,27250.0,20000.0,0,SUV,Automatic,,Amman
+290650128,https://jo.opensooq.com/en/search/290650128,byd,Song Plus,SONG PLUS,,2026,14500.0,9300.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290685518,https://jo.opensooq.com/en/search/290685518,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2021,21900.0,60000.0,0,SUV,Automatic,,Irbid
+290710044,https://jo.opensooq.com/en/search/290710044,volkswagen,ID 4 ID.4 Crozz Pure+,ID 4,ID.4 CROZZ PURE+,2021,19000.0,170000.0,0,SUV,Automatic,,Zarqa
+290033342,https://jo.opensooq.com/en/search/290033342,volkswagen,ID 4 ID.4 X,ID 4,ID.4 X,2021,21250.0,110000.0,0,SUV,Automatic,,Amman
+290728168,https://jo.opensooq.com/en/search/290728168,volkswagen,ID 4 ID.4 Crozz Pure+,ID 4,ID.4 CROZZ PURE+,2021,19900.0,140000.0,0,SUV,Automatic,,Amman
+290698710,https://jo.opensooq.com/en/search/290698710,volkswagen,ID 4 ID.4 X Pro,ID 4,ID.4 X PRO,2021,21750.0,107000.0,0,SUV,Automatic,,Irbid
+290696456,https://jo.opensooq.com/en/search/290696456,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2021,22000.0,230000.0,0,SUV,Automatic,,Amman
+290132274,https://jo.opensooq.com/en/search/290132274,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2021,22900.0,52000.0,0,SUV,Automatic,,Amman
+290589120,https://jo.opensooq.com/en/search/290589120,volkswagen,ID 4 ID.4 Crozz Pure+,ID 4,ID.4 CROZZ PURE+,2021,23000.0,77000.0,0,SUV,Automatic,,Amman
+290647718,https://jo.opensooq.com/en/search/290647718,volkswagen,ID 4 ID.4 Crozz Pure+,ID 4,ID.4 CROZZ PURE+,2021,21000.0,159000.0,0,SUV,Automatic,,Irbid
+289953576,https://jo.opensooq.com/en/search/289953576,kia,K5 GT,K5,GT,2021,20900.0,121000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Mafraq
+290668986,https://jo.opensooq.com/en/search/290668986,mercedes-benz,E-Class E 200,E-CLASS,E 200,2022,33000.0,60000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290704466,https://jo.opensooq.com/en/search/290704466,mercedes-benz,E-Class E 200,E-CLASS,E 200,2022,47000.0,52000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290733190,https://jo.opensooq.com/en/search/290733190,neta,GT,GT,,2023,19900.0,6800.0,0,Coupe,Automatic,,Amman
+290733168,https://jo.opensooq.com/en/search/290733168,ford,F-150 Lariat,F-150,LARIAT,2022,35000.0,115000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+289510998,https://jo.opensooq.com/en/search/289510998,ford,F-150 Lariat,F-150,LARIAT,2022,34000.0,96000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+290679234,https://jo.opensooq.com/en/search/290679234,ford,F-150 XLT,F-150,XLT,2022,27000.0,81000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+289978118,https://jo.opensooq.com/en/search/289978118,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2026,82000.0,1150.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290638414,https://jo.opensooq.com/en/search/290638414,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2026,81500.0,0.0,1,SUV,Automatic,"3,000 - 3,999 cc",Amman
+289978382,https://jo.opensooq.com/en/search/289978382,chevrolet,Colorado LT,COLORADO,LT,2021,8000.0,200000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+290556894,https://jo.opensooq.com/en/search/290556894,byd,Han,HAN,,2021,20900.0,100000.0,0,Sedan,Automatic,,Irbid
+290218518,https://jo.opensooq.com/en/search/290218518,toyota,Urban Cruiser GLX,URBAN,CRUISER GLX,2026,5000.0,7000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290634744,https://jo.opensooq.com/en/search/290634744,toyota,Urban Cruiser GLX,URBAN,CRUISER GLX,2026,21000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290271902,https://jo.opensooq.com/en/search/290271902,gmc,Acadia SLE,ACADIA,SLE,2022,13100.0,290000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290127066,https://jo.opensooq.com/en/search/290127066,toyota,RAV 4 XSE,RAV 4,XSE,2022,25300.0,120000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290125876,https://jo.opensooq.com/en/search/290125876,toyota,RAV 4 XLE,RAV 4,XLE,2022,26800.0,113000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+289222586,https://jo.opensooq.com/en/search/289222586,toyota,RAV 4 XLE,RAV 4,XLE,2022,23950.0,64000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290440146,https://jo.opensooq.com/en/search/290440146,toyota,RAV 4 XLE,RAV 4,XLE,2022,21300.0,60000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290026190,https://jo.opensooq.com/en/search/290026190,byd,Qin Plus,QIN,PLUS,2025,16200.0,7000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290332110,https://jo.opensooq.com/en/search/290332110,byd,Qin,QIN,,2025,21800.0,24000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Ramtha
+290710610,https://jo.opensooq.com/en/search/290710610,byd,Qin Plus,QIN,PLUS,2025,19900.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290042800,https://jo.opensooq.com/en/search/290042800,byd,Qin,QIN,,2025,3000.0,0.0,1,Sedan,Manual,"1,000 - 1,999 cc",Zarqa
+290688308,https://jo.opensooq.com/en/search/290688308,byd,Qin Plus,QIN,PLUS,2025,16000.0,30000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290640838,https://jo.opensooq.com/en/search/290640838,byd,Qin,QIN,,2025,16600.0,31000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+289411798,https://jo.opensooq.com/en/search/289411798,toyota,Highlander LE,HIGHLANDER,LE,2022,27300.0,50000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290701410,https://jo.opensooq.com/en/search/290701410,toyota,Highlander GLE,HIGHLANDER,GLE,2022,28000.0,67000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290404470,https://jo.opensooq.com/en/search/290404470,toyota,Highlander GLE,HIGHLANDER,GLE,2022,25800.0,67000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289923114,https://jo.opensooq.com/en/search/289923114,toyota,Highlander GLE,HIGHLANDER,GLE,2022,31900.0,149000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290644062,https://jo.opensooq.com/en/search/290644062,toyota,Highlander GLE,HIGHLANDER,GLE,2022,26950.0,54000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289737780,https://jo.opensooq.com/en/search/289737780,toyota,Highlander Platinum,HIGHLANDER,PLATINUM,2022,18000.0,30000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290075808,https://jo.opensooq.com/en/search/290075808,byd,Song Plus,SONG PLUS,,2022,23000.0,67.0,0,SUV,Automatic,,Irbid
+289892658,https://jo.opensooq.com/en/search/289892658,mercedes-benz,C-Class C 180,C-CLASS,C 180,2025,45750.0,19000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290418790,https://jo.opensooq.com/en/search/290418790,byd,Yuan,YUAN,,2022,19450.0,90000.0,0,SUV,Automatic,,Zarqa
+290126770,https://jo.opensooq.com/en/search/290126770,volkswagen,ID 4 ID.4 X Pure,ID 4,ID.4 X PURE,2022,23500.0,15300.0,0,SUV,Automatic,,Amman
+290645300,https://jo.opensooq.com/en/search/290645300,volkswagen,ID 4 ID.4 X Pure,ID 4,ID.4 X PURE,2022,20900.0,160000.0,0,SUV,Automatic,,Irbid
+290733762,https://jo.opensooq.com/en/search/290733762,volkswagen,ID 4 ID.4 X Pure,ID 4,ID.4 X PURE,2022,22700.0,100000.0,0,SUV,Automatic,,Amman
+289252360,https://jo.opensooq.com/en/search/289252360,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2022,25000.0,28000.0,0,SUV,Automatic,,Amman
+289678158,https://jo.opensooq.com/en/search/289678158,volkswagen,ID 4 ID.4 X Pure,ID 4,ID.4 X PURE,2022,20900.0,285000.0,0,SUV,Automatic,,Jerash
+288818128,https://jo.opensooq.com/en/search/288818128,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2022,23000.0,45000.0,0,SUV,Automatic,,Amman
+290699656,https://jo.opensooq.com/en/search/290699656,volkswagen,ID 4 ID.4 Crozz Pure+,ID 4,ID.4 CROZZ PURE+,2022,20500.0,215000.0,0,SUV,Automatic,,Amman
+289910146,https://jo.opensooq.com/en/search/289910146,volkswagen,ID 4 ID.4 Crozz Pure+,ID 4,ID.4 CROZZ PURE+,2022,23990.0,58000.0,0,SUV,Automatic,,Amman
+290309162,https://jo.opensooq.com/en/search/290309162,volkswagen,ID 4 ID.4 X Pure,ID 4,ID.4 X PURE,2022,20000.0,130000.0,0,Sedan,Automatic,,Amman
+290637602,https://jo.opensooq.com/en/search/290637602,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2022,20900.0,191000.0,0,SUV,Automatic,,Madaba
+289944494,https://jo.opensooq.com/en/search/289944494,mercedes-benz,EQC-Class EQC 400,EQC-CLASS,EQC 400,2021,37500.0,11000.0,0,SUV,Automatic,,Amman
+289159646,https://jo.opensooq.com/en/search/289159646,bmw,X5 Series X5 xDrive50e,X5,SERIES X5 XDRIVE50E,2022,44900.0,90000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289341506,https://jo.opensooq.com/en/search/289341506,mercedes-benz,CLA-CLass CLA 35 AMG,CLA-CLASS,CLA 35 AMG,2023,40500.0,60000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290162906,https://jo.opensooq.com/en/search/290162906,byd,Seal,SEAL,,2025,19500.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289871938,https://jo.opensooq.com/en/search/289871938,byd,Seal,SEAL,,2025,18750.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290709966,https://jo.opensooq.com/en/search/290709966,byd,Seal,SEAL,,2025,18750.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289458186,https://jo.opensooq.com/en/search/289458186,byd,Seal,SEAL,,2025,15600.0,40000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290695392,https://jo.opensooq.com/en/search/290695392,byd,Seal,SEAL,,2025,16500.0,35000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290677994,https://jo.opensooq.com/en/search/290677994,byd,Seal,SEAL,,2025,15000.0,58000.0,0,Sedan,Automatic,,Amman
+290649920,https://jo.opensooq.com/en/search/290649920,byd,Seal,SEAL,,2025,18700.0,13000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290594578,https://jo.opensooq.com/en/search/290594578,byd,Seal,SEAL,,2025,14300.0,36000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290405024,https://jo.opensooq.com/en/search/290405024,nissan,Patrol SE,PATROL,SE,2025,64900.0,20000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290638772,https://jo.opensooq.com/en/search/290638772,nissan,Patrol SE Platinum City,PATROL,SE PLATINUM CITY,2025,91000.0,12000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+289433342,https://jo.opensooq.com/en/search/289433342,mercedes-benz,GLE-Class GLE 350,GLE-CLASS,GLE 350,2024,54000.0,88000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290508660,https://jo.opensooq.com/en/search/290508660,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2024,62000.0,77000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Zarqa
+290119756,https://jo.opensooq.com/en/search/290119756,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2024,69900.0,18000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290525224,https://jo.opensooq.com/en/search/290525224,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2024,69000.0,25000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+288432604,https://jo.opensooq.com/en/search/288432604,toyota,Highlander Limited,HIGHLANDER,LIMITED,2023,33000.0,165000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+288273208,https://jo.opensooq.com/en/search/288273208,toyota,Highlander Limited,HIGHLANDER,LIMITED,2023,35000.0,27000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289929618,https://jo.opensooq.com/en/search/289929618,toyota,Highlander LE,HIGHLANDER,LE,2023,26900.0,86000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290540914,https://jo.opensooq.com/en/search/290540914,toyota,Highlander Platinum,HIGHLANDER,PLATINUM,2023,34900.0,50000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290419782,https://jo.opensooq.com/en/search/290419782,toyota,Highlander LE,HIGHLANDER,LE,2023,29800.0,1054.0,0,HatchBack,Automatic,,Amman
+290638388,https://jo.opensooq.com/en/search/290638388,toyota,Highlander Limited,HIGHLANDER,LIMITED,2023,35000.0,120000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290258414,https://jo.opensooq.com/en/search/290258414,mercedes-benz,GLC-Class GLC 200,GLC-CLASS,GLC 200,2020,10000.0,117000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290358380,https://jo.opensooq.com/en/search/290358380,hyundai,Santa Fe Limited,SANTA,FE LIMITED,2023,19950.0,40000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290408590,https://jo.opensooq.com/en/search/290408590,mercedes-benz,C-Class C 180,C-CLASS,C 180,2022,3700.0,65504.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289601560,https://jo.opensooq.com/en/search/289601560,mercedes-benz,C-Class C 200,C-CLASS,C 200,2022,42000.0,37000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289719676,https://jo.opensooq.com/en/search/289719676,mercedes-benz,C-Class C 180,C-CLASS,C 180,2022,38900.0,120000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289685186,https://jo.opensooq.com/en/search/289685186,land rover,Range Rover Sport HSE,RANGE ROVER,SPORT HSE,2022,50000.0,25000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+287134912,https://jo.opensooq.com/en/search/287134912,land rover,Range Rover Sport HSE,RANGE ROVER,SPORT HSE,2022,54000.0,74000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290315164,https://jo.opensooq.com/en/search/290315164,hyundai,Accent GLS,ACCENT,GLS,2023,12300.0,35000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290417000,https://jo.opensooq.com/en/search/290417000,hyundai,Accent SE,ACCENT,SE,2023,8600.0,122000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290539874,https://jo.opensooq.com/en/search/290539874,hyundai,Accent GL,ACCENT,GL,2023,11350.0,88000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290074850,https://jo.opensooq.com/en/search/290074850,hyundai,Accent GLS,ACCENT,GLS,2023,11300.0,47000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290684538,https://jo.opensooq.com/en/search/290684538,hyundai,Accent Standard,ACCENT,STANDARD,2023,11400.0,49000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290554812,https://jo.opensooq.com/en/search/290554812,nissan,Patrol SE,PATROL,SE,2020,33000.0,69000.0,0,SUV,Automatic,"5,000 - 5,999 cc",Amman
+289649346,https://jo.opensooq.com/en/search/289649346,toyota,Land Cruiser GR,LAND CRUISER,GR,2022,80500.0,70000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290586542,https://jo.opensooq.com/en/search/290586542,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2022,60500.0,40000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290657688,https://jo.opensooq.com/en/search/290657688,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2022,54500.0,56000.0,0,SUV,Automatic,"4,000 - 4,999 cc",Amman
+290124708,https://jo.opensooq.com/en/search/290124708,hongqi,E-HS9,E-HS9,,2021,34000.0,20000.0,0,SUV,Automatic,,Amman
+290697302,https://jo.opensooq.com/en/search/290697302,hongqi,E-HS9,E-HS9,,2021,30000.0,40000.0,0,SUV,Automatic,,Amman
+289768904,https://jo.opensooq.com/en/search/289768904,hyundai,Sonata Limited,SONATA,LIMITED,2021,19200.0,87000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290446214,https://jo.opensooq.com/en/search/290446214,hyundai,Sonata Limited,SONATA,LIMITED,2021,21000.0,63000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290599862,https://jo.opensooq.com/en/search/290599862,mercedes-benz,E-Class E 200,E-CLASS,E 200,2025,54000.0,20000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289942266,https://jo.opensooq.com/en/search/289942266,byd,Tang,TANG,,2025,31900.0,0.0,1,SUV,Automatic,,Irbid
+290487970,https://jo.opensooq.com/en/search/290487970,byd,Tang,TANG,,2025,40000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289278680,https://jo.opensooq.com/en/search/289278680,dongfeng,EX1,EX1,,2023,10250.0,1.0,0,HatchBack,Automatic,,Amman
+288102036,https://jo.opensooq.com/en/search/288102036,byd,Yuan,YUAN,,2023,21300.0,72000.0,0,SUV,Automatic,,Zarqa
+290284280,https://jo.opensooq.com/en/search/290284280,byd,Yuan,YUAN,,2023,21850.0,39000.0,0,SUV,Automatic,,Amman
+284325786,https://jo.opensooq.com/en/search/284325786,byd,Yuan,YUAN,,2023,22000.0,35000.0,0,SUV,Automatic,,Amman
+290028334,https://jo.opensooq.com/en/search/290028334,byd,Yuan,YUAN,,2023,21400.0,32000.0,0,SUV,Automatic,,Amman
+290401364,https://jo.opensooq.com/en/search/290401364,geely,Okavango Standard,OKAVANGO,STANDARD,2022,16500.0,85650.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289790772,https://jo.opensooq.com/en/search/289790772,toyota,Camry GLE,CAMRY,GLE,2024,24900.0,40000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+289733760,https://jo.opensooq.com/en/search/289733760,toyota,Camry SE,CAMRY,SE,2024,20950.0,58000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290730142,https://jo.opensooq.com/en/search/290730142,toyota,Camry GLE,CAMRY,GLE,2024,25000.0,73000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Mafraq
+290221110,https://jo.opensooq.com/en/search/290221110,jetour,T2,T2,,2025,28500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289303648,https://jo.opensooq.com/en/search/289303648,jetour,T2,T2,,2025,25500.0,20000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+286793562,https://jo.opensooq.com/en/search/286793562,jetour,T2,T2,,2025,30000.0,19000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+288795848,https://jo.opensooq.com/en/search/288795848,jetour,T2,T2,,2025,28800.0,56000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290633414,https://jo.opensooq.com/en/search/290633414,jetour,T2,T2,,2025,28500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290505880,https://jo.opensooq.com/en/search/290505880,tesla,Model S Long Range Plus,MODEL,S LONG RANGE PLUS,2021,25900.0,59000.0,0,Sedan,Automatic,,Zarqa
+289502004,https://jo.opensooq.com/en/search/289502004,byd,Song L,SONG L,,2025,33500.0,9000.0,0,SUV,Automatic,,Amman
+290062588,https://jo.opensooq.com/en/search/290062588,byd,Song L,SONG L,,2025,27000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290710460,https://jo.opensooq.com/en/search/290710460,byd,Song L,SONG L,,2025,35000.0,0.0,1,SUV,Automatic,,Zarqa
+290743904,https://jo.opensooq.com/en/search/290743904,byd,Song L,SONG L,,2025,24800.0,18000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289933584,https://jo.opensooq.com/en/search/289933584,xpeng,P5,P5,,2022,4000.0,82000.0,0,Sedan,Automatic,,Amman
+290552838,https://jo.opensooq.com/en/search/290552838,changan,E-Star,E-STAR,,2022,9750.0,20000.0,0,HatchBack,Automatic,,Amman
+290741912,https://jo.opensooq.com/en/search/290741912,changan,E-Star,E-STAR,,2022,4000.0,140000.0,0,HatchBack,Automatic,,Madaba
+290729184,https://jo.opensooq.com/en/search/290729184,changan,E-Star,E-STAR,,2022,9700.0,133000.0,0,HatchBack,Automatic,,Zarqa
+290187644,https://jo.opensooq.com/en/search/290187644,changan,E-Star,E-STAR,,2022,10750.0,44000.0,0,HatchBack,Automatic,,Amman
+290591358,https://jo.opensooq.com/en/search/290591358,changan,E-Star,E-STAR,,2022,8400.0,95000.0,0,HatchBack,Automatic,,Amman
+289791416,https://jo.opensooq.com/en/search/289791416,nissan,Sunny SV Plus,SUNNY,SV PLUS,2023,7900.0,70.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290384406,https://jo.opensooq.com/en/search/290384406,nissan,Sunny Standard,SUNNY,STANDARD,2023,7700.0,60000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290313390,https://jo.opensooq.com/en/search/290313390,weltmeister,E5,E5,,2023,18500.0,0.0,1,SUV,Automatic,,Amman
+289790994,https://jo.opensooq.com/en/search/289790994,toyota,Prius XLE,PRIUS,XLE,2021,16500.0,11000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290680914,https://jo.opensooq.com/en/search/290680914,toyota,Prius Prius,PRIUS,PRIUS,2021,15500.0,54000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290171426,https://jo.opensooq.com/en/search/290171426,neta,Aya,AYA,,2023,23500.0,1150.0,0,Sedan,Automatic,,Amman
+290641044,https://jo.opensooq.com/en/search/290641044,mercedes-benz,E-Class E 200,E-CLASS,E 200,2026,43750.0,27000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290304862,https://jo.opensooq.com/en/search/290304862,mercedes-benz,E-Class E 200,E-CLASS,E 200,2026,47000.0,28000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290305032,https://jo.opensooq.com/en/search/290305032,mercedes-benz,E-Class E 200,E-CLASS,E 200,2026,45000.0,27500.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290448748,https://jo.opensooq.com/en/search/290448748,mercedes-benz,E-Class E 200,E-CLASS,E 200,2026,55000.0,22000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+287826502,https://jo.opensooq.com/en/search/287826502,mercedes-benz,E-Class E 200,E-CLASS,E 200,2026,49000.0,11000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+290653530,https://jo.opensooq.com/en/search/290653530,mercedes-benz,E-Class E 200,E-CLASS,E 200,2026,61500.0,8000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289507014,https://jo.opensooq.com/en/search/289507014,toyota,Land Cruiser GXR,LAND CRUISER,GXR,2025,77900.0,0.0,1,SUV,Automatic,"3,000 - 3,999 cc",Amman
+289313788,https://jo.opensooq.com/en/search/289313788,byd,Qin Plus,QIN,PLUS,2021,18500.0,78000.0,0,Sedan,Automatic,,Irbid
+290710080,https://jo.opensooq.com/en/search/290710080,byd,Qin,QIN,,2021,15999.0,75000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290503388,https://jo.opensooq.com/en/search/290503388,chevrolet,Captiva LT,CAPTIVA,LT,2022,11900.0,79000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289791918,https://jo.opensooq.com/en/search/289791918,chevrolet,Captiva Standard,CAPTIVA,STANDARD,2022,12500.0,74000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290714706,https://jo.opensooq.com/en/search/290714706,chevrolet,Captiva 1LT,CAPTIVA,1LT,2022,11750.0,99000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290561428,https://jo.opensooq.com/en/search/290561428,chevrolet,Captiva 1LT,CAPTIVA,1LT,2022,13000.0,54000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290120270,https://jo.opensooq.com/en/search/290120270,byd,Tang,TANG,,2024,33300.0,65000.0,0,SUV,Automatic,,Zarqa
+289340408,https://jo.opensooq.com/en/search/289340408,mercedes-benz,GLE-Class GLE 350,GLE-CLASS,GLE 350,2022,46800.0,58000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289886844,https://jo.opensooq.com/en/search/289886844,chery,Other,OTHER,,2026,21000.0,0.0,1,PickUp,Manual,"2,000 - 2,999 cc",Zarqa
+290163164,https://jo.opensooq.com/en/search/290163164,kia,Niro EX,NIRO,EX,2020,15250.0,200000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290569290,https://jo.opensooq.com/en/search/290569290,kia,Niro EX,NIRO,EX,2020,15300.0,172000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290179288,https://jo.opensooq.com/en/search/290179288,kia,Niro EX Touring,NIRO,EX TOURING,2020,13950.0,120000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290742118,https://jo.opensooq.com/en/search/290742118,kia,Niro EX,NIRO,EX,2020,15700.0,150000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290685012,https://jo.opensooq.com/en/search/290685012,kia,Niro EX Touring,NIRO,EX TOURING,2020,16200.0,320000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290711982,https://jo.opensooq.com/en/search/290711982,kia,Niro EX,NIRO,EX,2020,13700.0,211000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290657576,https://jo.opensooq.com/en/search/290657576,kia,Niro EX,NIRO,EX,2020,15000.0,187000.0,0,SUV,Automatic,,Irbid
+290654490,https://jo.opensooq.com/en/search/290654490,kia,Niro EV Standard,NIRO,EV STANDARD,2020,16500.0,200000.0,0,SUV,Automatic,,Zarqa
+289454842,https://jo.opensooq.com/en/search/289454842,dongfeng,Vigo,VIGO,,2027,18500.0,0.0,1,SUV,Automatic,,Zarqa
+289590754,https://jo.opensooq.com/en/search/289590754,dongfeng,Vigo,VIGO,,2027,19900.0,0.0,1,SUV,Automatic,,Amman
+290673864,https://jo.opensooq.com/en/search/290673864,dongfeng,Vigo,VIGO,,2027,55123.0,0.0,1,Sedan,Automatic,,Amman
+290673876,https://jo.opensooq.com/en/search/290673876,dongfeng,Vigo,VIGO,,2027,55123.0,0.0,1,SUV,Automatic,,Amman
+287995342,https://jo.opensooq.com/en/search/287995342,jeep,Grand Cherokee Cherokee 4xe,GRAND,CHEROKEE CHEROKEE 4XE,2023,32500.0,60000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290711996,https://jo.opensooq.com/en/search/290711996,jeep,Grand Cherokee Cherokee 4xe,GRAND,CHEROKEE CHEROKEE 4XE,2023,31000.0,70000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289767802,https://jo.opensooq.com/en/search/289767802,jeep,Grand Cherokee Overland 4xe,GRAND,CHEROKEE OVERLAND 4XE,2023,35500.0,70000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290678524,https://jo.opensooq.com/en/search/290678524,toyota,Corolla Hybrid,COROLLA,HYBRID,2020,13400.0,95000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289834512,https://jo.opensooq.com/en/search/289834512,toyota,Corolla XLI,COROLLA,XLI,2020,17900.0,141000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290635238,https://jo.opensooq.com/en/search/290635238,nissan,X-Trail XE,X-TRAIL,XE,2023,21000.0,30000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+288995202,https://jo.opensooq.com/en/search/288995202,nissan,X-Trail XE,X-TRAIL,XE,2023,24950.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290638912,https://jo.opensooq.com/en/search/290638912,mercedes-benz,C-Class C 180,C-CLASS,C 180,2023,35500.0,82000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289704338,https://jo.opensooq.com/en/search/289704338,toyota,Camry GLE,CAMRY,GLE,2023,23700.0,90000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Irbid
+290339232,https://jo.opensooq.com/en/search/290339232,toyota,Camry Core Plus,CAMRY,CORE PLUS,2023,21000.0,75000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+290520646,https://jo.opensooq.com/en/search/290520646,toyota,Camry GLE,CAMRY,GLE,2023,24000.0,60000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290325836,https://jo.opensooq.com/en/search/290325836,toyota,Camry LE,CAMRY,LE,2023,21000.0,106000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+289704378,https://jo.opensooq.com/en/search/289704378,hyundai,Accent GLS,ACCENT,GLS,2024,13000.0,50000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+289565560,https://jo.opensooq.com/en/search/289565560,hyundai,Accent Limited,ACCENT,LIMITED,2024,15000.0,74000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289704926,https://jo.opensooq.com/en/search/289704926,volkswagen,ID 3 ID.3 Pure,ID,3 ID.3 PURE,2022,16400.0,130000.0,0,SUV,Automatic,,Irbid
+290266606,https://jo.opensooq.com/en/search/290266606,volkswagen,ID 3 Standard,ID,3 STANDARD,2022,5000.0,212000.0,0,HatchBack,Automatic,,Amman
+290235024,https://jo.opensooq.com/en/search/290235024,toyota,Corolla Cross XLE,COROLLA CROSS,XLE,2022,20800.0,70000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+290368644,https://jo.opensooq.com/en/search/290368644,toyota,RAV 4 XLE,RAV 4,XLE,2021,22900.0,58000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Irbid
+289767842,https://jo.opensooq.com/en/search/289767842,toyota,RAV 4 XLE,RAV 4,XLE,2021,20300.0,100000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+289489604,https://jo.opensooq.com/en/search/289489604,toyota,RAV 4 LE,RAV 4,LE,2021,21900.0,100000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290717900,https://jo.opensooq.com/en/search/290717900,toyota,RAV 4 Limited,RAV 4,LIMITED,2021,28500.0,90000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290066698,https://jo.opensooq.com/en/search/290066698,mazda,CX-30 Standard,CX-30,STANDARD,2022,17200.0,66000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289836708,https://jo.opensooq.com/en/search/289836708,land rover,Defender 110,DEFENDER,110,2022,51000.0,88000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290638550,https://jo.opensooq.com/en/search/290638550,land rover,Defender 110,DEFENDER,110,2023,49500.0,69000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290084332,https://jo.opensooq.com/en/search/290084332,land rover,Defender 110,DEFENDER,110,2023,58000.0,53000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+288530338,https://jo.opensooq.com/en/search/288530338,lexus,UX UX 300h,UX,UX 300H,2021,21000.0,58000.0,0,SUV,Automatic,,Amman
+290386084,https://jo.opensooq.com/en/search/290386084,lexus,UX Standard,UX,STANDARD,2021,17800.0,39000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289645640,https://jo.opensooq.com/en/search/289645640,bmw,5 Series 530,5,SERIES 530,2026,56500.0,21800.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290400398,https://jo.opensooq.com/en/search/290400398,byd,Sealion,SEALION,,2026,20199.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290449576,https://jo.opensooq.com/en/search/290449576,byd,Sealion,SEALION,,2026,22650.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289813160,https://jo.opensooq.com/en/search/289813160,byd,Sealion,SEALION,,2026,22650.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290739544,https://jo.opensooq.com/en/search/290739544,byd,Sealion,SEALION,,2026,22000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290633292,https://jo.opensooq.com/en/search/290633292,byd,Sealion,SEALION,,2026,21000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289752754,https://jo.opensooq.com/en/search/289752754,toyota,Camry LE,CAMRY,LE,2020,18500.0,150000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290635862,https://jo.opensooq.com/en/search/290635862,toyota,Camry XLE,CAMRY,XLE,2020,21500.0,132000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Al Karak
+290650588,https://jo.opensooq.com/en/search/290650588,toyota,Camry LE,CAMRY,LE,2020,14900.0,200000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290647766,https://jo.opensooq.com/en/search/290647766,toyota,Camry GLE,CAMRY,GLE,2020,20300.0,82000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Ramtha
+290675384,https://jo.opensooq.com/en/search/290675384,land rover,Defender 110 X-Dynamic,DEFENDER,110 X-DYNAMIC,2024,54300.0,59000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290649514,https://jo.opensooq.com/en/search/290649514,land rover,Defender 110,DEFENDER,110,2024,62500.0,17000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289835120,https://jo.opensooq.com/en/search/289835120,hyundai,Ioniq Standard,IONIQ,STANDARD,2021,17900.0,101000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290724702,https://jo.opensooq.com/en/search/290724702,hyundai,Ioniq Standard,IONIQ,STANDARD,2021,17500.0,123000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290636216,https://jo.opensooq.com/en/search/290636216,geely,Azkarra,AZKARRA,,2022,14999.0,47000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290214234,https://jo.opensooq.com/en/search/290214234,jeep,Grand Cherokee Cherokee 4xe,GRAND,CHEROKEE CHEROKEE 4XE,2022,34000.0,69000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290091328,https://jo.opensooq.com/en/search/290091328,jeep,Grand Cherokee Summit 4xe,GRAND,CHEROKEE SUMMIT 4XE,2022,34500.0,80000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289598294,https://jo.opensooq.com/en/search/289598294,dongfeng,E70,E70,,2024,17900.0,34500.0,0,Sedan,Automatic,,Amman
+290448252,https://jo.opensooq.com/en/search/290448252,nissan,Leaf Standard,LEAF,STANDARD,2020,9000.0,90000.0,0,Sedan,Automatic,,Ramtha
+290740676,https://jo.opensooq.com/en/search/290740676,nissan,Leaf S,LEAF,S,2020,8000.0,5000.0,0,SUV,Automatic,,Amman
+290014618,https://jo.opensooq.com/en/search/290014618,mercedes-benz,C-Class C 180,C-CLASS,C 180,2026,48250.0,21000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289683826,https://jo.opensooq.com/en/search/289683826,nissan,Ariya Engage FWD,ARIYA,ENGAGE FWD,2022,21500.0,60000.0,0,SUV,Automatic,,Zarqa
+289749812,https://jo.opensooq.com/en/search/289749812,nissan,Ariya Empower+ FWD,ARIYA,EMPOWER+ FWD,2022,23850.0,0.0,1,SUV,Automatic,,Amman
+290497716,https://jo.opensooq.com/en/search/290497716,hyundai,Santa Fe GL,SANTA,FE GL,2021,21550.0,110000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+290063394,https://jo.opensooq.com/en/search/290063394,byd,Leopard 8,LEOPARD,8,2025,58000.0,60000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290632926,https://jo.opensooq.com/en/search/290632926,byd,Leopard 5,LEOPARD,5,2025,48000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289749672,https://jo.opensooq.com/en/search/289749672,nissan,Patrol SE,PATROL,SE,2024,54900.0,10000.0,0,SUV,Automatic,"4,000 - 4,999 cc",Amman
+290586906,https://jo.opensooq.com/en/search/290586906,nissan,Sunny SV,SUNNY,SV,2026,13500.0,500.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289683566,https://jo.opensooq.com/en/search/289683566,dongfeng,D60 Standard,D60,STANDARD,2023,15500.0,0.0,1,Sedan,Automatic,,Zarqa
+290204160,https://jo.opensooq.com/en/search/290204160,avatr,7,7,,2027,36300.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290213066,https://jo.opensooq.com/en/search/290213066,zx,Auto Grandlion Luxury,AUTO,GRANDLION LUXURY,2026,27900.0,0.0,1,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+289558628,https://jo.opensooq.com/en/search/289558628,byd,Qin,QIN,,2024,22500.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290729666,https://jo.opensooq.com/en/search/290729666,byd,Qin,QIN,,2024,18300.0,28000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290694192,https://jo.opensooq.com/en/search/290694192,byd,Qin Plus,QIN,PLUS,2024,20500.0,35000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290682444,https://jo.opensooq.com/en/search/290682444,byd,Qin,QIN,,2024,20800.0,25000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290673684,https://jo.opensooq.com/en/search/290673684,byd,Qin,QIN,,2024,18000.0,20000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290658088,https://jo.opensooq.com/en/search/290658088,byd,Qin,QIN,,2024,17900.0,36000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290634900,https://jo.opensooq.com/en/search/290634900,byd,Qin,QIN,,2024,18300.0,24000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290537170,https://jo.opensooq.com/en/search/290537170,byd,Tang,TANG,,2022,29700.0,75000.0,0,SUV,Automatic,,Amman
+290062242,https://jo.opensooq.com/en/search/290062242,bmw,iX Series iX3,IX,SERIES IX3,2023,30000.0,85000.0,0,Sedan,Automatic,,Amman
+290492646,https://jo.opensooq.com/en/search/290492646,hyundai,Sonata Standard,SONATA,STANDARD,2022,18500.0,114000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289732270,https://jo.opensooq.com/en/search/289732270,toyota,Camry LE,CAMRY,LE,2025,29800.0,900.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+290732954,https://jo.opensooq.com/en/search/290732954,toyota,Camry XSE,CAMRY,XSE,2025,24000.0,50.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290689330,https://jo.opensooq.com/en/search/290689330,toyota,Camry LE,CAMRY,LE,2025,29900.0,15000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+290677282,https://jo.opensooq.com/en/search/290677282,toyota,Camry Lumiere HEV,CAMRY,LUMIERE HEV,2025,35500.0,400.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Irbid
+290651404,https://jo.opensooq.com/en/search/290651404,toyota,Camry LE,CAMRY,LE,2025,22800.0,55000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290058982,https://jo.opensooq.com/en/search/290058982,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2023,24000.0,68000.0,0,SUV,Automatic,,Amman
+290737622,https://jo.opensooq.com/en/search/290737622,volkswagen,ID 4 ID.4 Crozz Pure+,ID 4,ID.4 CROZZ PURE+,2023,23700.0,30000.0,0,SUV,Automatic,,Amman
+290674194,https://jo.opensooq.com/en/search/290674194,volkswagen,ID 4 ID.4 X Pro,ID 4,ID.4 X PRO,2023,25000.0,170000.0,0,HatchBack,Automatic,,Amman
+290656362,https://jo.opensooq.com/en/search/290656362,volkswagen,ID 4 ID.4 X Pro,ID 4,ID.4 X PRO,2023,26500.0,30000.0,0,SUV,Automatic,,Amman
+290651052,https://jo.opensooq.com/en/search/290651052,volkswagen,ID 4 Standard,ID 4,STANDARD,2023,29500.0,23000.0,0,SUV,Automatic,,Amman
+289575222,https://jo.opensooq.com/en/search/289575222,volkswagen,ID 4 ID.4 Crozz Pro,ID 4,ID.4 CROZZ PRO,2023,23700.0,96000.0,0,SUV,Automatic,,Amman
+289499336,https://jo.opensooq.com/en/search/289499336,audi,Q5 Q5 Sportback,Q5,Q5 SPORTBACK,2022,29900.0,0.0,1,SUV,Automatic,,Zarqa
+288406032,https://jo.opensooq.com/en/search/288406032,audi,Q5 SQ5 Sportback,Q5,SQ5 SPORTBACK,2022,29500.0,6000.0,0,SUV,Automatic,,Amman
+290742374,https://jo.opensooq.com/en/search/290742374,audi,Q5 Q5 Sportback,Q5,Q5 SPORTBACK,2022,29500.0,0.0,1,HatchBack,Automatic,,Irbid
+290445940,https://jo.opensooq.com/en/search/290445940,byd,E2,E2,,2025,14450.0,18000.0,0,HatchBack,Automatic,,Amman
+290299262,https://jo.opensooq.com/en/search/290299262,byd,Song Plus,SONG PLUS,,2027,25900.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290541078,https://jo.opensooq.com/en/search/290541078,byd,Song Plus,SONG PLUS,,2027,26500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289494928,https://jo.opensooq.com/en/search/289494928,byd,Song Plus,SONG PLUS,,2027,26500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290657866,https://jo.opensooq.com/en/search/290657866,byd,Song Plus,SONG PLUS,,2027,26000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290652932,https://jo.opensooq.com/en/search/290652932,byd,Song Plus,SONG PLUS,,2027,26900.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290718442,https://jo.opensooq.com/en/search/290718442,hyundai,Ioniq 6,IONIQ,6,2024,23500.0,18000.0,0,Sedan,Automatic,,Zarqa
+289899626,https://jo.opensooq.com/en/search/289899626,hyundai,Ioniq 6,IONIQ,6,2024,23500.0,18000.0,0,Sedan,Automatic,,Zarqa
+290112916,https://jo.opensooq.com/en/search/290112916,neta,X 500,X,500,2023,18500.0,87000.0,0,SUV,Automatic,,Amman
+290683146,https://jo.opensooq.com/en/search/290683146,neta,X 400,X,400,2023,15900.0,130000.0,0,SUV,Automatic,,Irbid
+290112394,https://jo.opensooq.com/en/search/290112394,toyota,RAV 4 LE,RAV 4,LE,2024,21900.0,54000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290674292,https://jo.opensooq.com/en/search/290674292,toyota,RAV 4 SE,RAV 4,SE,2024,23500.0,40000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290494850,https://jo.opensooq.com/en/search/290494850,byd,Song L,SONG L,,2023,29000.0,35000.0,0,HatchBack,Automatic,,Amman
+290445238,https://jo.opensooq.com/en/search/290445238,swm,X30LEV,X30LEV,,2024,13500.0,0.0,1,Bus - Van,Automatic,,Amman
+290490960,https://jo.opensooq.com/en/search/290490960,jetour,T2,T2,,2024,25250.0,33000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289397750,https://jo.opensooq.com/en/search/289397750,kia,Seltos GT-Line,SELTOS,GT-LINE,2023,14900.0,68000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290632120,https://jo.opensooq.com/en/search/290632120,changan,Other,OTHER,,2027,37000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290628760,https://jo.opensooq.com/en/search/290628760,changan,Other,OTHER,,2027,25900.0,0.0,1,SUV,Automatic,,Amman
+290628774,https://jo.opensooq.com/en/search/290628774,changan,Other,OTHER,,2027,36000.0,0.0,1,SUV,Automatic,,Amman
+289917332,https://jo.opensooq.com/en/search/289917332,changan,Other,OTHER,,2027,36000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290334212,https://jo.opensooq.com/en/search/290334212,mitsubishi,Mirage GLX,MIRAGE,GLX,2021,7100.0,57000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Zarqa
+289391782,https://jo.opensooq.com/en/search/289391782,toyota,Corolla LE,COROLLA,LE,2026,17000.0,0.0,1,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289395292,https://jo.opensooq.com/en/search/289395292,changan,Eado Eado Plus Sport,EADO,EADO PLUS SPORT,2020,12000.0,70000.0,0,Sedan,Automatic,,Zarqa
+290661248,https://jo.opensooq.com/en/search/290661248,changan,Eado Eado Plus Sport,EADO,EADO PLUS SPORT,2020,12500.0,150000.0,0,SUV,Automatic,,Amman
+289779480,https://jo.opensooq.com/en/search/289779480,hyundai,Accent Standard,ACCENT,STANDARD,2022,10900.0,51000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290492246,https://jo.opensooq.com/en/search/290492246,toyota,Corolla Cross GLI,COROLLA CROSS,GLI,2025,25000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290387732,https://jo.opensooq.com/en/search/290387732,toyota,Corolla Cross L,COROLLA CROSS,L,2025,26400.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290711524,https://jo.opensooq.com/en/search/290711524,toyota,Corolla Cross GLI,COROLLA CROSS,GLI,2025,25900.0,6500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289923724,https://jo.opensooq.com/en/search/289923724,volkswagen,ID 7 ID.7 VIZZION Air,ID,7 ID.7 VIZZION AIR,2023,27500.0,15.0,0,Sedan,Automatic,,Amman
+290214278,https://jo.opensooq.com/en/search/290214278,volkswagen,Amarok Standard,AMAROK,STANDARD,2023,27900.0,0.0,1,PickUp,Manual,"2,000 - 2,999 cc",Amman
+290541532,https://jo.opensooq.com/en/search/290541532,hyundai,Avante SE,AVANTE,SE,2023,17350.0,98000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+289876932,https://jo.opensooq.com/en/search/289876932,mercedes-benz,CLE-Class CLE 200,CLE-CLASS,CLE 200,2024,57000.0,40000.0,0,Coupe,Automatic,"2,000 - 2,999 cc",Amman
+289726444,https://jo.opensooq.com/en/search/289726444,dongfeng,Shine,SHINE,,2026,11500.0,1500.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290630822,https://jo.opensooq.com/en/search/290630822,dongfeng,Mage EV,MAGE,EV,2027,22800.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289969424,https://jo.opensooq.com/en/search/289969424,kia,Pegas EX,PEGAS,EX,2023,9350.0,80000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+289939450,https://jo.opensooq.com/en/search/289939450,kia,Pegas EX,PEGAS,EX,2023,9350.0,57000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290673714,https://jo.opensooq.com/en/search/290673714,kia,Pegas EX,PEGAS,EX,2023,55123.0,66000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290308340,https://jo.opensooq.com/en/search/290308340,kia,Niro EX Touring,NIRO,EX TOURING,2021,18000.0,130000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290736942,https://jo.opensooq.com/en/search/290736942,kia,Niro EX,NIRO,EX,2021,14000.0,132000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290301556,https://jo.opensooq.com/en/search/290301556,neta,U 400,U,400,2023,14990.0,35000.0,0,SUV,Automatic,,Zarqa
+290055138,https://jo.opensooq.com/en/search/290055138,neta,U 400,U,400,2023,3000.0,56000.0,0,Sedan,Automatic,,Amman
+289871462,https://jo.opensooq.com/en/search/289871462,neta,U Pro 500,U,PRO 500,2023,17000.0,500.0,0,SUV,Automatic,,Amman
+289876202,https://jo.opensooq.com/en/search/289876202,riddara,RD6,RD6,,2025,26500.0,0.0,1,PickUp,Automatic,,Zarqa
+290207950,https://jo.opensooq.com/en/search/290207950,hyundai,Tucson Limited,TUCSON,LIMITED,2022,20900.0,130000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290723522,https://jo.opensooq.com/en/search/290723522,hyundai,Tucson Limited,TUCSON,LIMITED,2022,22500.0,120000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290399982,https://jo.opensooq.com/en/search/290399982,hyundai,Tucson Limited,TUCSON,LIMITED,2022,21999.0,100000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290164192,https://jo.opensooq.com/en/search/290164192,porsche,718 Cayman,718,CAYMAN,2024,79500.0,22000.0,0,Coupe,Automatic,"2,000 - 2,999 cc",Amman
+290164556,https://jo.opensooq.com/en/search/290164556,bmw,3 Series i3 eDrive35L,3,SERIES I3 EDRIVE35L,2024,33500.0,26000.0,0,Sedan,Automatic,,Amman
+290723962,https://jo.opensooq.com/en/search/290723962,bmw,3 Series i3 eDrive35L,3,SERIES I3 EDRIVE35L,2024,32000.0,49000.0,0,Sedan,Automatic,,Amman
+290107838,https://jo.opensooq.com/en/search/290107838,byd,Song Pro,SONG PRO,,2025,20800.0,4500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290734332,https://jo.opensooq.com/en/search/290734332,byd,Song Pro,SONG PRO,,2025,23600.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289483714,https://jo.opensooq.com/en/search/289483714,byd,Song Pro,SONG PRO,,2025,20800.0,15000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290633366,https://jo.opensooq.com/en/search/290633366,byd,Song Pro,SONG PRO,,2025,25000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290633160,https://jo.opensooq.com/en/search/290633160,byd,Song Pro,SONG PRO,,2025,25000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290567528,https://jo.opensooq.com/en/search/290567528,gmc,Canyon AT4X,CANYON,AT4X,2026,44999.0,400.0,0,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+290252968,https://jo.opensooq.com/en/search/290252968,hyundai,Kona Premium,KONA,PREMIUM,2023,18350.0,42000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290614898,https://jo.opensooq.com/en/search/290614898,hyundai,Kona Standard,KONA,STANDARD,2023,18500.0,82000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290634570,https://jo.opensooq.com/en/search/290634570,hyundai,Kona Comfort,KONA,COMFORT,2023,16500.0,140000.0,0,HatchBack,Automatic,,Zarqa
+290712008,https://jo.opensooq.com/en/search/290712008,changan,Eado Basic,EADO,BASIC,2023,13000.0,170000.0,0,Sedan,Automatic,,Zarqa
+290736890,https://jo.opensooq.com/en/search/290736890,changan,Eado EV460,EADO,EV460,2023,14800.0,36400.0,0,Sedan,Automatic,,Irbid
+289724026,https://jo.opensooq.com/en/search/289724026,toyota,C-HR GX,C-HR,GX,2023,18950.0,62000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+290741292,https://jo.opensooq.com/en/search/290741292,toyota,C-HR GX,C-HR,GX,2023,18700.0,28000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289921366,https://jo.opensooq.com/en/search/289921366,toyota,Corolla Cross LE,COROLLA CROSS,LE,2023,20600.0,29000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290273946,https://jo.opensooq.com/en/search/290273946,toyota,Corolla Cross LE,COROLLA CROSS,LE,2023,18900.0,81000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290700132,https://jo.opensooq.com/en/search/290700132,toyota,Corolla Cross XLE,COROLLA CROSS,XLE,2023,19700.0,1000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289513992,https://jo.opensooq.com/en/search/289513992,kia,Niro EX Touring,NIRO,EX TOURING,2022,19200.0,58000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290252794,https://jo.opensooq.com/en/search/290252794,kia,Niro LX,NIRO,LX,2022,17250.0,78000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290722224,https://jo.opensooq.com/en/search/290722224,kia,Niro Standard,NIRO,STANDARD,2022,20500.0,44600.0,0,SUV,Automatic,,Amman
+290607808,https://jo.opensooq.com/en/search/290607808,kia,Niro EX Touring,NIRO,EX TOURING,2022,21900.0,62000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290685542,https://jo.opensooq.com/en/search/290685542,kia,Niro Standard,NIRO,STANDARD,2022,18000.0,137000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290661882,https://jo.opensooq.com/en/search/290661882,kia,Niro Standard,NIRO,STANDARD,2022,16300.0,61500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290209846,https://jo.opensooq.com/en/search/290209846,baic,BJ Series BJ40,BJ,SERIES BJ40,2022,22500.0,30000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290205818,https://jo.opensooq.com/en/search/290205818,toyota,Camry SE,CAMRY,SE,2021,20800.0,63000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290437994,https://jo.opensooq.com/en/search/290437994,toyota,Camry GLE,CAMRY,GLE,2021,15950.0,130000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+289560854,https://jo.opensooq.com/en/search/289560854,hyundai,Ioniq Standard,IONIQ,STANDARD,2022,13900.0,133000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Madaba
+289200900,https://jo.opensooq.com/en/search/289200900,hyundai,Ioniq Standard,IONIQ,STANDARD,2022,13800.0,115000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290637182,https://jo.opensooq.com/en/search/290637182,hyundai,Ioniq Standard,IONIQ,STANDARD,2022,16500.0,98000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Salt
+290632756,https://jo.opensooq.com/en/search/290632756,hyundai,Ioniq,IONIQ,,2022,14000.0,150000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290487126,https://jo.opensooq.com/en/search/290487126,bmw,4 Series i4 M50,4,SERIES I4 M50,2023,49900.0,3000.0,0,Coupe,Automatic,,Amman
+290681934,https://jo.opensooq.com/en/search/290681934,bmw,4 Series i4 eDrive40,4,SERIES I4 EDRIVE40,2023,33000.0,58000.0,0,Sedan,Automatic,,Amman
+290710488,https://jo.opensooq.com/en/search/290710488,chevrolet,Menlo,MENLO,,2020,13750.0,145000.0,0,SUV,Automatic,,Zarqa
+289873196,https://jo.opensooq.com/en/search/289873196,seres,Seres 5,SERES,5,2024,22650.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290593036,https://jo.opensooq.com/en/search/290593036,seres,Seres 3,SERES,3,2024,16200.0,1850.0,0,HatchBack,Automatic,,Jerash
+290341456,https://jo.opensooq.com/en/search/290341456,volkswagen,Caddy Caddy,CADDY,CADDY,2024,5000.0,200000.0,0,Bus - Van,Manual,"2,000 - 2,999 cc",Zarqa
+290657426,https://jo.opensooq.com/en/search/290657426,mercedes-benz,GLC-Class GLC 200,GLC-CLASS,GLC 200,2025,58000.0,12000.0,0,Coupe,Automatic,"1,000 - 1,999 cc",Amman
+289344802,https://jo.opensooq.com/en/search/289344802,rox,Rox 01,ROX,01,2027,56500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289822544,https://jo.opensooq.com/en/search/289822544,mitsubishi,Attrage GLS,ATTRAGE,GLS,2023,8450.0,30000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290607272,https://jo.opensooq.com/en/search/290607272,mitsubishi,Attrage GLX,ATTRAGE,GLX,2023,8500.0,90000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290650112,https://jo.opensooq.com/en/search/290650112,mitsubishi,Attrage GLS,ATTRAGE,GLS,2023,9100.0,60000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+289871492,https://jo.opensooq.com/en/search/289871492,hongqi,E-HS9,E-HS9,,2025,47000.0,0.0,1,SUV,Automatic,,Zarqa
+290637982,https://jo.opensooq.com/en/search/290637982,hongqi,E-HS9,E-HS9,,2025,46000.0,0.0,1,SUV,Automatic,,Amman
+290708636,https://jo.opensooq.com/en/search/290708636,dodge,Ram Limited,RAM,LIMITED,2020,30100.0,65000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+290743970,https://jo.opensooq.com/en/search/290743970,dodge,Ram Rebel,RAM,REBEL,2020,32700.0,200000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Tafila
+290291444,https://jo.opensooq.com/en/search/290291444,hyundai,Elantra Standard,ELANTRA,STANDARD,2021,4500.0,150000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290634340,https://jo.opensooq.com/en/search/290634340,hyundai,Elantra GL Plus,ELANTRA,GL PLUS,2021,16250.0,174000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290701522,https://jo.opensooq.com/en/search/290701522,lexus,ES ES 300,ES,ES 300,2021,23800.0,50000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290701306,https://jo.opensooq.com/en/search/290701306,chevrolet,Camaro SS,CAMARO,SS,2022,26000.0,87000.0,0,Coupe,Automatic,"2,000 - 2,999 cc",Amman
+290527650,https://jo.opensooq.com/en/search/290527650,jetour,T2,T2,,2027,34900.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290567476,https://jo.opensooq.com/en/search/290567476,jetour,T2,T2,,2027,32500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290496732,https://jo.opensooq.com/en/search/290496732,mg,MG 5,MG,5,2023,5200.0,90000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290718940,https://jo.opensooq.com/en/search/290718940,mg,MG 5,MG,5,2023,7200.0,68000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290717672,https://jo.opensooq.com/en/search/290717672,mg,MG 5,MG,5,2023,8500.0,64000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290375056,https://jo.opensooq.com/en/search/290375056,hyundai,Creta S+,CRETA,S+,2023,13800.0,68000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Amman
+290521640,https://jo.opensooq.com/en/search/290521640,toyota,RAV 4 XSE,RAV 4,XSE,2020,20200.0,160000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Irbid
+290616750,https://jo.opensooq.com/en/search/290616750,jetour,T1,T1,,2026,27800.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290729706,https://jo.opensooq.com/en/search/290729706,jetour,T1,T1,,2026,5500.0,12000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+288962874,https://jo.opensooq.com/en/search/288962874,bmw,5 Series 530e,5,SERIES 530E,2021,36000.0,80000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+284167322,https://jo.opensooq.com/en/search/284167322,mitsubishi,L200 Standard,L200,STANDARD,2026,29900.0,0.0,1,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+290675320,https://jo.opensooq.com/en/search/290675320,mitsubishi,L200 Double Cab GLX,L200,DOUBLE CAB GLX,2026,32000.0,9000.0,0,PickUp,Automatic,"2,000 - 2,999 cc",Zarqa
+287983712,https://jo.opensooq.com/en/search/287983712,other,Other,OTHER,,2027,33000.0,0.0,1,PickUp,Automatic,"1,000 - 1,999 cc",Amman
+287984344,https://jo.opensooq.com/en/search/287984344,nissan,Frontier Standard,FRONTIER,STANDARD,2027,36000.0,0.0,1,PickUp,Automatic,"1,000 - 1,999 cc",Amman
+289859432,https://jo.opensooq.com/en/search/289859432,gt,2027 Isuzu D-Max GT,2027,ISUZU D-MAX GT,2027,35000.0,0.0,1,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+289527032,https://jo.opensooq.com/en/search/289527032,tank,500,500,,2024,40000.0,8000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290685212,https://jo.opensooq.com/en/search/290685212,chevrolet,Tahoe LT,TAHOE,LT,2022,37900.0,90000.0,0,SUV,Automatic,"5,000 - 5,999 cc",Amman
+290588872,https://jo.opensooq.com/en/search/290588872,byd,Song Plus,SONG PLUS,,2023,25650.0,34000.0,0,SUV,Automatic,,Amman
+290627998,https://jo.opensooq.com/en/search/290627998,byd,Song Plus,SONG PLUS,,2023,25300.0,47000.0,0,SUV,Automatic,,Amman
+290628776,https://jo.opensooq.com/en/search/290628776,tesla,Model 3 Standard Plus,MODEL 3,STANDARD PLUS,2023,19800.0,52000.0,0,Sedan,Automatic,,Amman
+290614832,https://jo.opensooq.com/en/search/290614832,tesla,Model 3 Standard Plus,MODEL 3,STANDARD PLUS,2023,20500.0,56000.0,0,Sedan,Automatic,,Amman
+290639896,https://jo.opensooq.com/en/search/290639896,tesla,Model 3 Standard,MODEL 3,STANDARD,2023,5000.0,1000.0,0,Sedan,Automatic,,Amman
+290591860,https://jo.opensooq.com/en/search/290591860,gac,EMPOW,EMPOW,,2026,11750.0,1200.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290430378,https://jo.opensooq.com/en/search/290430378,kaiyi,X3 Pro,X3,PRO,2022,15900.0,100000.0,0,SUV,Automatic,,Amman
+290449280,https://jo.opensooq.com/en/search/290449280,mg,MG 3,MG,3,2026,10000.0,0.0,1,HatchBack,Automatic,"1,000 - 1,999 cc",Amman
+290699164,https://jo.opensooq.com/en/search/290699164,mg,MG HS,MG,HS,2026,24500.0,3500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290136458,https://jo.opensooq.com/en/search/290136458,land rover,Range Rover Sport HSE,RANGE ROVER,SPORT HSE,2024,105000.0,39000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290726840,https://jo.opensooq.com/en/search/290726840,land rover,Range Rover Vogue,RANGE ROVER,VOGUE,2024,170000.0,9000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+286224048,https://jo.opensooq.com/en/search/286224048,kia,K5 EX,K5,EX,2020,16500.0,94000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+289737348,https://jo.opensooq.com/en/search/289737348,mercedes-benz,S-Class S 450,S-CLASS,S 450,2022,85000.0,64000.0,0,Sedan,Automatic,"3,000 - 3,999 cc",Amman
+286082706,https://jo.opensooq.com/en/search/286082706,mitsubishi,Attrage GLX,ATTRAGE,GLX,2022,7900.0,65000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+286881536,https://jo.opensooq.com/en/search/286881536,gac,GS3 EMZOOM,GS3,EMZOOM,2025,13500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290337730,https://jo.opensooq.com/en/search/290337730,mitsubishi,Outlander Sport,OUTLANDER,SPORT,2020,13500.0,152000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Irbid
+289526082,https://jo.opensooq.com/en/search/289526082,toyota,Hilux GLX,HILUX,GLX,2023,30000.0,29000.0,0,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+290656144,https://jo.opensooq.com/en/search/290656144,toyota,Hilux Adenture,HILUX,ADENTURE,2023,31000.0,60000.0,0,PickUp,Manual,"2,000 - 2,999 cc",Amman
+290745472,https://jo.opensooq.com/en/search/290745472,hyundai,Verna S,VERNA,S,2026,3700.0,125000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290745258,https://jo.opensooq.com/en/search/290745258,changan,Eado EV460,EADO,EV460,2021,12800.0,93000.0,0,Sedan,Automatic,,Amman
+290735474,https://jo.opensooq.com/en/search/290735474,changan,Eado Full Option,EADO,FULL OPTION,2021,12950.0,200000.0,0,Sedan,Automatic,,Irbid
+290745076,https://jo.opensooq.com/en/search/290745076,lexus,NX NX 350h,NX,NX 350H,2022,39000.0,20000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+289910952,https://jo.opensooq.com/en/search/289910952,hongqi,OUSADO Standard,OUSADO,STANDARD,2025,21500.0,100.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290745128,https://jo.opensooq.com/en/search/290745128,toyota,Corolla Hybrid,COROLLA,HYBRID,2024,51000.0,1000.0,0,Sedan,Automatic,0 - 499 cc,Amman
+290744740,https://jo.opensooq.com/en/search/290744740,byd,Dolphin,DOLPHIN,,2023,15800.0,70000.0,0,HatchBack,Automatic,,Zarqa
+286553816,https://jo.opensooq.com/en/search/286553816,byd,Dolphin,DOLPHIN,,2023,16500.0,40000.0,0,HatchBack,Automatic,,Amman
+283869612,https://jo.opensooq.com/en/search/283869612,byd,Dolphin,DOLPHIN,,2023,14000.0,25000.0,0,HatchBack,Automatic,,Amman
+286183744,https://jo.opensooq.com/en/search/286183744,isuzu,D-Max LS,D-MAX,LS,2027,32500.0,0.0,1,SUV,Automatic,"3,000 - 3,999 cc",Amman
+287585408,https://jo.opensooq.com/en/search/287585408,kia,Bongo,BONGO,,2026,16000.0,0.0,1,Truck,Manual,"2,000 - 2,999 cc",Amman
+288654046,https://jo.opensooq.com/en/search/288654046,toyota,Hilux Standard,HILUX,STANDARD,2026,33000.0,0.0,1,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+288654060,https://jo.opensooq.com/en/search/288654060,nissan,Navara Standard,NAVARA,STANDARD,2026,26500.0,0.0,1,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+290744690,https://jo.opensooq.com/en/search/290744690,hyundai,Elantra Limited,ELANTRA,LIMITED,2023,18000.0,95000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290641252,https://jo.opensooq.com/en/search/290641252,hyundai,Elantra SE,ELANTRA,SE,2023,19000.0,1000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290636052,https://jo.opensooq.com/en/search/290636052,hyundai,Elantra Limited,ELANTRA,LIMITED,2023,18500.0,100000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290744666,https://jo.opensooq.com/en/search/290744666,hyundai,Porter,PORTER,,2022,16500.0,50.0,0,Truck,Manual,"2,000 - 2,999 cc",Amman
+289252448,https://jo.opensooq.com/en/search/289252448,byd,Song Plus,SONG PLUS,,2024,26000.0,50000.0,0,SUV,Automatic,,Amman
+290294438,https://jo.opensooq.com/en/search/290294438,byd,Song Plus,SONG PLUS,,2024,26300.0,18000.0,0,SUV,Automatic,,Amman
+290695400,https://jo.opensooq.com/en/search/290695400,byd,Song Plus,SONG PLUS,,2024,25600.0,68000.0,0,SUV,Automatic,,Amman
+289804454,https://jo.opensooq.com/en/search/289804454,byd,Song Plus,SONG PLUS,,2024,26800.0,22000.0,0,SUV,Automatic,,Zarqa
+289829574,https://jo.opensooq.com/en/search/289829574,byd,Song Plus,SONG PLUS,,2024,26500.0,50000.0,0,SUV,Automatic,,Amman
+290654740,https://jo.opensooq.com/en/search/290654740,jetour,T2,T2,,2026,31000.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+289993470,https://jo.opensooq.com/en/search/289993470,jetour,T2,T2,,2026,29750.0,29000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290662490,https://jo.opensooq.com/en/search/290662490,jetour,T2,T2,,2026,29900.0,14000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290571322,https://jo.opensooq.com/en/search/290571322,jetour,T2,T2,,2026,30500.0,13800.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289681490,https://jo.opensooq.com/en/search/289681490,jetour,T2,T2,,2026,29800.0,100.0,0,SUV,Automatic,"1,000 - 1,999 cc",Irbid
+289524692,https://jo.opensooq.com/en/search/289524692,byd,Seagull,SEAGULL,,2024,14000.0,50000.0,0,HatchBack,Automatic,,Amman
+283869544,https://jo.opensooq.com/en/search/283869544,byd,Seagull,SEAGULL,,2024,13500.0,55000.0,0,HatchBack,Automatic,,Amman
+290478418,https://jo.opensooq.com/en/search/290478418,byd,Seagull,SEAGULL,,2024,14750.0,18000.0,0,Sedan,Automatic,,Amman
+289829632,https://jo.opensooq.com/en/search/289829632,byd,Seagull,SEAGULL,,2024,13000.0,40000.0,0,SUV,Automatic,,Amman
+290318960,https://jo.opensooq.com/en/search/290318960,mercedes-benz,E-Class E 300,E-CLASS,E 300,2023,56000.0,3000.0,0,Coupe,Automatic,"2,000 - 2,999 cc",Amman
+290743086,https://jo.opensooq.com/en/search/290743086,mg,MG GT,MG,GT,2022,9700.0,120000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Salt
+290683310,https://jo.opensooq.com/en/search/290683310,mg,MG 5,MG,5,2022,9500.0,15.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290743446,https://jo.opensooq.com/en/search/290743446,tesla,Model 3 Long Range,MODEL 3,LONG RANGE,2021,17000.0,175000.0,0,Sedan,Automatic,,Amman
+290309072,https://jo.opensooq.com/en/search/290309072,tesla,Model 3 Standard Plus,MODEL 3,STANDARD PLUS,2021,16900.0,104000.0,0,Sedan,Automatic,,Salt
+290668676,https://jo.opensooq.com/en/search/290668676,tesla,Model 3 Standard,MODEL 3,STANDARD,2021,15500.0,140000.0,0,Sedan,Automatic,,Amman
+290421284,https://jo.opensooq.com/en/search/290421284,toyota,Venza Limited,VENZA,LIMITED,2021,24900.0,30000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290693554,https://jo.opensooq.com/en/search/290693554,hyundai,Elantra GL,ELANTRA,GL,2022,37000.0,250000.0,0,Sedan,Manual,"1,000 - 1,999 cc",Amman
+290742606,https://jo.opensooq.com/en/search/290742606,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2023,28900.0,27000.0,0,SUV,Automatic,,Amman
+288605408,https://jo.opensooq.com/en/search/288605408,volkswagen,ID 6 ID.6 Crozz Pro,ID 6,ID.6 CROZZ PRO,2023,26000.0,45000.0,0,SUV,Automatic,,Amman
+289805436,https://jo.opensooq.com/en/search/289805436,bmw,4 Series i4 eDrive35,4,SERIES I4 EDRIVE35,2024,36500.0,49000.0,0,Sedan,Automatic,,Zarqa
+290712296,https://jo.opensooq.com/en/search/290712296,changan,E-Star,E-STAR,,2023,10500.0,122000.0,0,HatchBack,Automatic,,Mafraq
+290714886,https://jo.opensooq.com/en/search/290714886,changan,E-Star,E-STAR,,2023,10650.0,60000.0,0,HatchBack,Automatic,,Amman
+289592878,https://jo.opensooq.com/en/search/289592878,changan,E-Star,E-STAR,,2023,9200.0,137000.0,0,HatchBack,Automatic,,Amman
+290639154,https://jo.opensooq.com/en/search/290639154,changan,E-Star,E-STAR,,2023,10900.0,60000.0,0,SUV,Automatic,,Irbid
+290082272,https://jo.opensooq.com/en/search/290082272,byd,Seagull,SEAGULL,,2023,13600.0,87000.0,0,SUV,Automatic,,Amman
+290224548,https://jo.opensooq.com/en/search/290224548,byd,Seagull,SEAGULL,,2023,13700.0,50000.0,0,SUV,Automatic,,Amman
+289852522,https://jo.opensooq.com/en/search/289852522,byd,Seagull,SEAGULL,,2023,12900.0,35000.0,0,HatchBack,Automatic,,Amman
+289564628,https://jo.opensooq.com/en/search/289564628,byd,Seagull,SEAGULL,,2023,12950.0,405.0,0,HatchBack,Automatic,,Amman
+290674500,https://jo.opensooq.com/en/search/290674500,byd,Seagull,SEAGULL,,2023,13800.0,40000.0,0,HatchBack,Automatic,,Amman
+290654818,https://jo.opensooq.com/en/search/290654818,audi,Q4 e-tron Q4 e-tron,Q4,E-TRON Q4 E-TRON,2022,31000.0,70000.0,0,SUV,Automatic,,Amman
+290738096,https://jo.opensooq.com/en/search/290738096,deepal,S07,S07,,2027,27500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290738048,https://jo.opensooq.com/en/search/290738048,deepal,S07,S07,,2027,27500.0,0.0,1,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290737774,https://jo.opensooq.com/en/search/290737774,baic,X Series X7,X,SERIES X7,2023,16800.0,43500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290736936,https://jo.opensooq.com/en/search/290736936,byd,E3,E3,,2020,14500.0,170000.0,0,Sedan,Automatic,,Amman
+290735144,https://jo.opensooq.com/en/search/290735144,honda,City LX,CITY,LX,2023,12700.0,70000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290735096,https://jo.opensooq.com/en/search/290735096,bmw,iX Series iX3,IX,SERIES IX3,2022,29000.0,480.0,0,SUV,Automatic,,Amman
+289844306,https://jo.opensooq.com/en/search/289844306,toyota,Highlander GLE,HIGHLANDER,GLE,2020,25800.0,103000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290734086,https://jo.opensooq.com/en/search/290734086,tesla,Model 3 Standard Plus,MODEL 3,STANDARD PLUS,2020,17200.0,75000.0,0,Sedan,Automatic,,Ramtha
+290655710,https://jo.opensooq.com/en/search/290655710,tesla,Model 3 Standard Plus,MODEL 3,STANDARD PLUS,2020,15000.0,93000.0,0,Sedan,Automatic,,Ajloun
+290734042,https://jo.opensooq.com/en/search/290734042,kia,Rio EX,RIO,EX,2020,8600.0,84000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Amman
+290708312,https://jo.opensooq.com/en/search/290708312,nissan,Sentra GXE,SENTRA,GXE,2020,6800.0,130000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290645882,https://jo.opensooq.com/en/search/290645882,mercedes-benz,C-Class C 200,C-CLASS,C 200,2020,25700.0,65000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290733218,https://jo.opensooq.com/en/search/290733218,mercedes-benz,GLC-Class GLC 200,GLC-CLASS,GLC 200,2022,40000.0,68000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290459342,https://jo.opensooq.com/en/search/290459342,kia,K3 Standard,K3,STANDARD,2021,14800.0,75000.0,0,Sedan,Automatic,,Amman
+290732370,https://jo.opensooq.com/en/search/290732370,byd,Han,HAN,,2022,24900.0,76000.0,0,Sedan,Automatic,,Jerash
+290729960,https://jo.opensooq.com/en/search/290729960,land rover,Defender 110 X-Dynamic,DEFENDER,110 X-DYNAMIC,2025,59500.0,70000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290022986,https://jo.opensooq.com/en/search/290022986,honda,CR-V EX Plus,CR-V,EX PLUS,2021,20750.0,55000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+289792376,https://jo.opensooq.com/en/search/289792376,mitsubishi,L200 Standard,L200,STANDARD,2022,21500.0,75000.0,0,PickUp,Automatic,0 - 499 cc,Amman
+290716370,https://jo.opensooq.com/en/search/290716370,mitsubishi,L200 Double Cab GLX,L200,DOUBLE CAB GLX,2022,22000.0,90000.0,0,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+290693142,https://jo.opensooq.com/en/search/290693142,mitsubishi,L200 Double Cab GL,L200,DOUBLE CAB GL,2022,22000.0,125000.0,0,PickUp,Automatic,"2,000 - 2,999 cc",Tafila
+290727842,https://jo.opensooq.com/en/search/290727842,nissan,Leaf SL,LEAF,SL,2022,10000.0,50000.0,0,Sedan,Automatic,,Irbid
+286882390,https://jo.opensooq.com/en/search/286882390,ford,Territory,TERRITORY,,2026,30000.0,7000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290404988,https://jo.opensooq.com/en/search/290404988,zeekr,7X,7X,,2026,37800.0,0.0,1,SUV,Automatic,,Amman
+290726318,https://jo.opensooq.com/en/search/290726318,tesla,Model 3 Long Range,MODEL 3,LONG RANGE,2022,22500.0,62000.0,0,Sedan,Automatic,,Amman
+290669706,https://jo.opensooq.com/en/search/290669706,tesla,Model 3 Standard Plus,MODEL 3,STANDARD PLUS,2022,18900.0,80000.0,0,Sedan,Automatic,,Amman
+290726292,https://jo.opensooq.com/en/search/290726292,gmc,Sierra AT4,SIERRA,AT4,2021,29000.0,150000.0,0,PickUp,Automatic,"2,000 - 2,999 cc",Zarqa
+290724820,https://jo.opensooq.com/en/search/290724820,jeep,Wrangler Sahara 4xe,WRANGLER,SAHARA 4XE,2022,41000.0,58000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290724152,https://jo.opensooq.com/en/search/290724152,byd,E2,E2,,2023,15300.0,118000.0,0,SUV,Automatic,,Zarqa
+290724018,https://jo.opensooq.com/en/search/290724018,byd,Song Plus EV 2024 2024 BYD Song Plus,SONG PLUS,EV 2024 2024 BYD SONG PLUS,2025,26700.0,39000.0,0,SUV,Automatic,,Amman
+290723556,https://jo.opensooq.com/en/search/290723556,chevrolet,Bolt,BOLT,,2020,13500.0,230000.0,0,HatchBack,Automatic,,Amman
+290723338,https://jo.opensooq.com/en/search/290723338,ford,Mustang GT,MUSTANG,GT,2022,21900.0,20000.0,0,SUV,Automatic,,Amman
+290042156,https://jo.opensooq.com/en/search/290042156,ford,Mustang Mach 1,MUSTANG,MACH 1,2022,5000.0,0.0,1,SUV,Automatic,,Zarqa
+290630316,https://jo.opensooq.com/en/search/290630316,nissan,Sunny Standard,SUNNY,STANDARD,2022,8700.0,87000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289893116,https://jo.opensooq.com/en/search/289893116,nissan,Sunny Standard,SUNNY,STANDARD,2022,8900.0,75000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+289958946,https://jo.opensooq.com/en/search/289958946,byd,Qin,QIN,,2023,16700.0,57000.0,0,Sedan,Automatic,,Amman
+289784534,https://jo.opensooq.com/en/search/289784534,bmw,5 Series 530e,5,SERIES 530E,2020,27000.0,151000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290720934,https://jo.opensooq.com/en/search/290720934,byd,Song Plus,SONG PLUS,,2021,21800.0,110000.0,0,SUV,Automatic,,Irbid
+290087332,https://jo.opensooq.com/en/search/290087332,baic,BJ Series BJ30,BJ,SERIES BJ30,2025,23500.0,20000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290638678,https://jo.opensooq.com/en/search/290638678,baic,BJ Series BJ30,BJ,SERIES BJ30,2025,23900.0,0.0,1,SUV,Automatic,,Amman
+290719336,https://jo.opensooq.com/en/search/290719336,kia,Sorento LX,SORENTO,LX,2022,24950.0,64000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290700314,https://jo.opensooq.com/en/search/290700314,kia,Sorento SX Prestige AWD,SORENTO,SX PRESTIGE AWD,2022,24999.0,80000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290718962,https://jo.opensooq.com/en/search/290718962,mercedes-benz,S-Class S 320,S-CLASS,S 320,2020,57500.0,65000.0,0,Sedan,Automatic,"3,000 - 3,999 cc",Amman
+290716900,https://jo.opensooq.com/en/search/290716900,jetour,X70,X70,,2027,17200.0,1000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290516754,https://jo.opensooq.com/en/search/290516754,byd,Atto 3,ATTO,3,2025,22750.0,77000.0,0,SUV,Automatic,,Zarqa
+290648220,https://jo.opensooq.com/en/search/290648220,byd,Atto 3,ATTO,3,2025,23300.0,0.0,1,SUV,Automatic,,Zarqa
+290155346,https://jo.opensooq.com/en/search/290155346,suzuki,Ciaz GLX,CIAZ,GLX,2023,9700.0,70000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290155790,https://jo.opensooq.com/en/search/290155790,kia,Sonet Standard,SONET,STANDARD,2025,14400.0,48000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290714148,https://jo.opensooq.com/en/search/290714148,kia,Picanto EX,PICANTO,EX,2022,3500.0,180000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Amman
+290635922,https://jo.opensooq.com/en/search/290635922,kia,Picanto Standard,PICANTO,STANDARD,2022,10000.0,27000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Zarqa
+290713968,https://jo.opensooq.com/en/search/290713968,bmw,X5 Series X5 xDrive40i,X5,SERIES X5 XDRIVE40I,2024,54000.0,0.0,1,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290633076,https://jo.opensooq.com/en/search/290633076,bmw,X5 Series The X5 M Competition,X5,SERIES THE X5 M COMPETITION,2024,99000.0,43000.0,0,SUV,Automatic,"4,000 - 4,999 cc",Amman
+290713914,https://jo.opensooq.com/en/search/290713914,toyota,Hilux GLX,HILUX,GLX,2022,23500.0,195000.0,0,PickUp,Manual,"2,000 - 2,999 cc",Al Karak
+290713306,https://jo.opensooq.com/en/search/290713306,audi,A3 S3 Sedan,A3,S3 SEDAN,2024,3232.0,3555.0,0,Coupe,Automatic,,Zarqa
+290713214,https://jo.opensooq.com/en/search/290713214,neta,V Standard,V,STANDARD,2024,12000.0,33000.0,0,HatchBack,Automatic,,Amman
+289787604,https://jo.opensooq.com/en/search/289787604,mitsubishi,Mirage GLX,MIRAGE,GLX,2023,8900.0,76000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Amman
+290711882,https://jo.opensooq.com/en/search/290711882,toyota,C-HR Standard,C-HR,STANDARD,2020,16800.0,72000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290711552,https://jo.opensooq.com/en/search/290711552,genesis,GV60,GV60,,2023,27400.0,47000.0,0,SUV,Automatic,,Amman
+289776210,https://jo.opensooq.com/en/search/289776210,honda,City Standard,CITY,STANDARD,2020,11800.0,98000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290042464,https://jo.opensooq.com/en/search/290042464,byd,Yuan,YUAN,,2025,4000.0,0.0,1,SUV,Automatic,,Zarqa
+289348410,https://jo.opensooq.com/en/search/289348410,byd,Yuan,YUAN,,2025,24000.0,0.0,1,SUV,Automatic,,Zarqa
+290710228,https://jo.opensooq.com/en/search/290710228,byd,Han,HAN,,2025,33200.0,0.0,1,Sedan,Automatic,,Zarqa
+289442286,https://jo.opensooq.com/en/search/289442286,changan,E-Star,E-STAR,,2024,11900.0,51000.0,0,HatchBack,Automatic,,Amman
+290674510,https://jo.opensooq.com/en/search/290674510,changan,E-Star,E-STAR,,2024,11500.0,40000.0,0,Sedan,Automatic,,Amman
+290593542,https://jo.opensooq.com/en/search/290593542,bmw,5 Series 530e,5,SERIES 530E,2022,36000.0,87000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Zarqa
+290691596,https://jo.opensooq.com/en/search/290691596,bmw,5 Series 530,5,SERIES 530,2022,39500.0,80000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290709038,https://jo.opensooq.com/en/search/290709038,hyundai,Avante Limited,AVANTE,LIMITED,2021,19000.0,1000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+289988196,https://jo.opensooq.com/en/search/289988196,hyundai,Accent GLS,ACCENT,GLS,2025,13500.0,68000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290703412,https://jo.opensooq.com/en/search/290703412,tesla,Model 3 Long Range,MODEL 3,LONG RANGE,2025,5000.0,60000.0,0,Sedan,Automatic,,Irbid
+290702260,https://jo.opensooq.com/en/search/290702260,land rover,Range Rover Sport HSE,RANGE ROVER,SPORT HSE,2021,55000.0,91000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+290700750,https://jo.opensooq.com/en/search/290700750,dodge,Ram Big Horn,RAM,BIG HORN,2021,27750.0,0.0,1,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+287865452,https://jo.opensooq.com/en/search/287865452,tesla,Model X Long Range,MODEL,X LONG RANGE,2020,32000.0,50000.0,0,SUV,Automatic,,Zarqa
+290693328,https://jo.opensooq.com/en/search/290693328,chevrolet,Bolt,BOLT,,2023,17900.0,2.0,0,SUV,Automatic,,Amman
+290698124,https://jo.opensooq.com/en/search/290698124,hyundai,Kona Sport,KONA,SPORT,2021,15000.0,128000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Salt
+290607420,https://jo.opensooq.com/en/search/290607420,hyundai,Kona Comfort,KONA,COMFORT,2021,15200.0,188000.0,0,HatchBack,Automatic,,Amman
+290697392,https://jo.opensooq.com/en/search/290697392,kia,Pegas LX,PEGAS,LX,2025,10500.0,5000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290695584,https://jo.opensooq.com/en/search/290695584,byd,Yuan,YUAN,,2024,22200.0,59000.0,0,SUV,Automatic,,Amman
+289483728,https://jo.opensooq.com/en/search/289483728,byd,Yuan,YUAN,,2024,19990.0,38000.0,0,SUV,Automatic,,Amman
+289763738,https://jo.opensooq.com/en/search/289763738,byd,Yuan,YUAN,,2024,22800.0,28500.0,0,SUV,Automatic,,Amman
+290695370,https://jo.opensooq.com/en/search/290695370,kia,Pegas EX,PEGAS,EX,2020,8800.0,49000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290694590,https://jo.opensooq.com/en/search/290694590,mitsubishi,Lancer GLX,LANCER,GLX,2027,3700.0,334696.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290694490,https://jo.opensooq.com/en/search/290694490,toyota,Crown Crown,CROWN,CROWN,2025,38000.0,4000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Amman
+287840620,https://jo.opensooq.com/en/search/287840620,jeep,Gladiator Rubicon,GLADIATOR,RUBICON,2021,32500.0,65000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+290644888,https://jo.opensooq.com/en/search/290644888,jeep,Gladiator Rubicon,GLADIATOR,RUBICON,2021,34750.0,103000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+290196166,https://jo.opensooq.com/en/search/290196166,mercedes-benz,CLA-CLass CLA 45 AMG,CLA-CLASS,CLA 45 AMG,2021,51000.0,68000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Irbid
+290651318,https://jo.opensooq.com/en/search/290651318,dongfeng,Sky EV01,SKY,EV01,2027,19350.0,5500.0,0,SUV,Automatic,,Irbid
+290651202,https://jo.opensooq.com/en/search/290651202,forthing,T5 Evo,T5,EVO,2024,9100.0,50000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290688976,https://jo.opensooq.com/en/search/290688976,deepal,S05,S05,,2027,24500.0,2000.0,0,HatchBack,Automatic,,Salt
+290686360,https://jo.opensooq.com/en/search/290686360,hyundai,Ioniq Standard,IONIQ,STANDARD,2027,11500.0,2017.0,0,Sedan,Automatic,,Irbid
+290686064,https://jo.opensooq.com/en/search/290686064,volkswagen,ID 6 ID.6 X Pure,ID 6,ID.6 X PURE,2021,23800.0,180000.0,0,SUV,Automatic,,Amman
+288971184,https://jo.opensooq.com/en/search/288971184,byd,Han,HAN,,2023,25000.0,34000.0,0,Sedan,Automatic,,Amman
+289605278,https://jo.opensooq.com/en/search/289605278,byd,Sealion,SEALION,,2025,22500.0,9000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290683854,https://jo.opensooq.com/en/search/290683854,geely,Preface,PREFACE,,2026,18500.0,16000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290683250,https://jo.opensooq.com/en/search/290683250,skywell,ET5,ET5,,2023,22500.0,30000.0,0,SUV,Automatic,,Amman
+290682450,https://jo.opensooq.com/en/search/290682450,toyota,Corolla Hybrid,COROLLA,HYBRID,2025,21000.0,43000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290677368,https://jo.opensooq.com/en/search/290677368,toyota,Corolla Hybrid,COROLLA,HYBRID,2025,13500.0,999.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290406932,https://jo.opensooq.com/en/search/290406932,kia,Bongo,BONGO,,2023,17250.0,96000.0,0,Truck,Manual,"2,000 - 2,999 cc",Amman
+290682096,https://jo.opensooq.com/en/search/290682096,kia,K3 Standard,K3,STANDARD,2020,18000.0,233592.0,0,Sedan,Automatic,,Amman
+290405088,https://jo.opensooq.com/en/search/290405088,zeekr,1,1,,2024,38800.0,0.0,1,Sedan,Automatic,,Amman
+290679250,https://jo.opensooq.com/en/search/290679250,ford,F-150 XLT,F-150,XLT,2023,19500.0,85000.0,0,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+290578970,https://jo.opensooq.com/en/search/290578970,mercedes-benz,EQS-Class EQS 450+ SUV,EQS-CLASS,EQS 450+ SUV,2023,79000.0,0.0,1,SUV,Automatic,,Amman
+290678798,https://jo.opensooq.com/en/search/290678798,suzuki,Alto Standard,ALTO,STANDARD,2021,4600.0,100000.0,0,HatchBack,Manual,500 - 999 cc,Amman
+290678446,https://jo.opensooq.com/en/search/290678446,kia,Morning Standard,MORNING,STANDARD,2027,6200.0,103000.0,0,HatchBack,Manual,"1,000 - 1,999 cc",Amman
+290639122,https://jo.opensooq.com/en/search/290639122,changan,SL03,SL03,,2025,21500.0,59000.0,0,Sedan,Automatic,,Amman
+290674668,https://jo.opensooq.com/en/search/290674668,hyundai,Avante Standard,AVANTE,STANDARD,2020,3100.0,10000.0,0,Sedan,Manual,"1,000 - 1,999 cc",Amman
+290634576,https://jo.opensooq.com/en/search/290634576,toyota,Prius Limited,PRIUS,LIMITED,2022,17200.0,209000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Amman
+290632078,https://jo.opensooq.com/en/search/290632078,kia,K5 Standard,K5,STANDARD,2025,26000.0,29000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290673070,https://jo.opensooq.com/en/search/290673070,changan,CS15,CS15,,2022,10000.0,70815.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290672382,https://jo.opensooq.com/en/search/290672382,peugeot,Boxer L2H2,BOXER,L2H2,2020,14500.0,200000.0,0,Bus - Van,Manual,"2,000 - 2,999 cc",Amman
+290671126,https://jo.opensooq.com/en/search/290671126,mercedes-benz,EQA-Class EQA 260,EQA-CLASS,EQA 260,2022,26500.0,48.0,0,SUV,Automatic,,Amman
+289284140,https://jo.opensooq.com/en/search/289284140,exeed,RX,RX,,2026,27000.0,9000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290670966,https://jo.opensooq.com/en/search/290670966,neta,S,S,,2023,22500.0,35000.0,0,Sedan,Automatic,,Irbid
+290112784,https://jo.opensooq.com/en/search/290112784,tesla,Model Y Standard Range,MODEL,Y STANDARD RANGE,2023,28800.0,0.0,1,SUV,Automatic,,Zarqa
+290668498,https://jo.opensooq.com/en/search/290668498,kia,Niro Standard,NIRO,STANDARD,2026,13400.0,27000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290668456,https://jo.opensooq.com/en/search/290668456,changan,E-Star,E-STAR,,2025,11000.0,70000.0,0,HatchBack,Automatic,,Amman
+290668370,https://jo.opensooq.com/en/search/290668370,toyota,Yaris SE,YARIS,SE,2021,13200.0,60000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290627764,https://jo.opensooq.com/en/search/290627764,jetour,X50,X50,,2026,13500.0,3500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290667284,https://jo.opensooq.com/en/search/290667284,byd,Destroyer 05,DESTROYER,05,2024,16150.0,22000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Zarqa
+290667310,https://jo.opensooq.com/en/search/290667310,mitsubishi,Pajero Standard,PAJERO,STANDARD,2022,14000.0,150000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290665826,https://jo.opensooq.com/en/search/290665826,neta,V Standard,V,STANDARD,2022,15000.0,60000.0,0,HatchBack,Automatic,,Amman
+290661788,https://jo.opensooq.com/en/search/290661788,ford,F-150 Lariat,F-150,LARIAT,2021,26000.0,170000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+288747242,https://jo.opensooq.com/en/search/288747242,ford,F-150 King Ranch,F-150,KING RANCH,2021,30000.0,120000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+290658468,https://jo.opensooq.com/en/search/290658468,byd,Song Pro,SONG PRO,,2024,21700.0,12000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290658262,https://jo.opensooq.com/en/search/290658262,renault,Sandero,SANDERO,,2023,7500.0,59000.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Irbid
+290616368,https://jo.opensooq.com/en/search/290616368,dongfeng,Nammi Box,NAMMI,BOX,2024,12000.0,71000.0,0,SUV,Automatic,,Amman
+290656574,https://jo.opensooq.com/en/search/290656574,haval,H6 LUXURY,H6,LUXURY,2026,23300.0,1500.0,0,SUV,Automatic,"1,000 - 1,999 cc",Ajloun
+290656184,https://jo.opensooq.com/en/search/290656184,nissan,X-Trail XE,X-TRAIL,XE,2020,21500.0,42000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290654634,https://jo.opensooq.com/en/search/290654634,gmc,Terrain SLE,TERRAIN,SLE,2021,8300.0,1000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290653772,https://jo.opensooq.com/en/search/290653772,changan,Alsvin Alsvin V7 Luxury,ALSVIN,ALSVIN V7 LUXURY,2023,7600.0,50000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290608184,https://jo.opensooq.com/en/search/290608184,chevrolet,Camaro RS,CAMARO,RS,2020,22500.0,83000.0,0,Convertible,Automatic,"2,000 - 2,999 cc",Amman
+290648328,https://jo.opensooq.com/en/search/290648328,kia,EV5 GT,EV5,GT,2021,14500.0,42000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Aqaba
+290646928,https://jo.opensooq.com/en/search/290646928,audi,A4 Sedan,A4,SEDAN,2021,27500.0,76000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290646878,https://jo.opensooq.com/en/search/290646878,mitsubishi,Xpander GLX,XPANDER,GLX,2024,7500.0,48000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+288891278,https://jo.opensooq.com/en/search/288891278,dodge,Ram Limited,RAM,LIMITED,2022,36500.0,131000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+290303560,https://jo.opensooq.com/en/search/290303560,bmw,3 Series 330e,3,SERIES 330E,2023,33750.0,78000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290540330,https://jo.opensooq.com/en/search/290540330,bmw,3 Series 330e,3,SERIES 330E,2022,33900.0,50000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290645596,https://jo.opensooq.com/en/search/290645596,ford,Focus Standard,FOCUS,STANDARD,2027,3400.0,112586.0,0,HatchBack,Automatic,"1,000 - 1,999 cc",Irbid
+290644546,https://jo.opensooq.com/en/search/290644546,toyota,bZ bZ4X,BZ,BZ4X,2022,22750.0,75000.0,0,SUV,Automatic,,Zarqa
+290644532,https://jo.opensooq.com/en/search/290644532,byd,Atto 3,ATTO,3,2023,20000.0,90000.0,0,SUV,Automatic,,Amman
+289983224,https://jo.opensooq.com/en/search/289983224,kia,Sportage Sportage X-Pro Prestige,SPORTAGE,SPORTAGE X-PRO PRESTIGE,2024,3000.0,108000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290109190,https://jo.opensooq.com/en/search/290109190,kia,EV6 GT AWD,EV6,GT AWD,2022,4000.0,80000.0,0,SUV,Automatic,,Zarqa
+290216896,https://jo.opensooq.com/en/search/290216896,kia,Bongo,BONGO,,2022,3000.0,80000.0,0,PickUp,Automatic,,Zarqa
+290640476,https://jo.opensooq.com/en/search/290640476,toyota,4 Runner SR5 Premium,4,RUNNER SR5 PREMIUM,2023,27500.0,150000.0,0,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290596496,https://jo.opensooq.com/en/search/290596496,kia,EV6 Wind RWD,EV6,WIND RWD,2023,22500.0,93000.0,0,SUV,Automatic,,Salt
+290639992,https://jo.opensooq.com/en/search/290639992,lexus,LX LX 600,LX,LX 600,2024,110000.0,45000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Ramtha
+289688030,https://jo.opensooq.com/en/search/289688030,toyota,RAV 4 Basic,RAV 4,BASIC,2025,27750.0,0.0,1,SUV,Automatic,"2,000 - 2,999 cc",Zarqa
+290639390,https://jo.opensooq.com/en/search/290639390,haval,H6 H6 Hev,H6,H6 HEV,2022,19000.0,61800.0,0,SUV,Automatic,"1,000 - 1,999 cc",Amman
+290639016,https://jo.opensooq.com/en/search/290639016,bmw,7 Series 730,7,SERIES 730,2021,49900.0,70000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290574118,https://jo.opensooq.com/en/search/290574118,gmc,Yukon AT4,YUKON,AT4,2023,59000.0,30000.0,0,SUV,Automatic,"5,000 - 5,999 cc",Amman
+290350430,https://jo.opensooq.com/en/search/290350430,mazda,BT-50 Standard,BT-50,STANDARD,2020,10900.0,110000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+289274892,https://jo.opensooq.com/en/search/289274892,rising,R7,R7,,2022,24000.0,27500.0,0,SUV,Automatic,,Amman
+290633614,https://jo.opensooq.com/en/search/290633614,rising,R7,R7,,2022,22000.0,45000.0,0,SUV,Automatic,,Zarqa
+290636114,https://jo.opensooq.com/en/search/290636114,hyundai,Kona Premium,KONA,PREMIUM,2020,14850.0,160000.0,0,Sedan,Automatic,,Irbid
+290635946,https://jo.opensooq.com/en/search/290635946,toyota,Corolla XLI,COROLLA,XLI,2021,14000.0,85000.0,0,Sedan,Automatic,"1,000 - 1,999 cc",Amman
+290635260,https://jo.opensooq.com/en/search/290635260,mercedes-benz,GT-Class AMG GT 43,GT-CLASS,AMG GT 43,2021,61000.0,70000.0,0,Sedan,Automatic,"3,000 - 3,999 cc",Amman
+290635162,https://jo.opensooq.com/en/search/290635162,bmw,X7 Series X7 xDrive50i M Sport,X7,SERIES X7 XDRIVE50I M SPORT,2022,39000.0,48600.0,0,SUV,Automatic,"3,000 - 3,999 cc",Amman
+290633848,https://jo.opensooq.com/en/search/290633848,toyota,Alphard 2.4L,ALPHARD,2.4L,2027,15000.0,85000.0,0,Sedan,Manual,,Ajloun
+290402224,https://jo.opensooq.com/en/search/290402224,jmc,Grand Avenue,GRAND,AVENUE,2025,28500.0,0.0,1,PickUp,Automatic,"2,000 - 2,999 cc",Amman
+290633676,https://jo.opensooq.com/en/search/290633676,neta,U Pro 500,U,PRO 500,2024,18500.0,0.0,1,SUV,Automatic,,Zarqa
+290633558,https://jo.opensooq.com/en/search/290633558,lexus,ES ES 300,ES,ES 300,2022,32250.0,90000.0,0,Sedan,Automatic,"2,000 - 2,999 cc",Amman
+290633494,https://jo.opensooq.com/en/search/290633494,weltmeister,EX5,EX5,,2023,18500.0,0.0,1,SUV,Automatic,,Zarqa
+290633118,https://jo.opensooq.com/en/search/290633118,weltmeister,EX5,EX5,,2023,18500.0,600.0,0,SUV,Automatic,,Zarqa
+290633328,https://jo.opensooq.com/en/search/290633328,chery,Other,OTHER,,2021,17500.0,20000.0,0,HatchBack,Automatic,,Zarqa
+290632964,https://jo.opensooq.com/en/search/290632964,jetour,T2,T2,,2023,28000.0,56000.0,0,SUV,Automatic,"1,000 - 1,999 cc",Zarqa
+290632664,https://jo.opensooq.com/en/search/290632664,isuzu,D-Max GT,D-MAX,GT,2025,32500.0,17000.0,0,PickUp,Automatic,"3,000 - 3,999 cc",Amman
+289310734,https://jo.opensooq.com/en/search/289310734,bmw,X5 Series X5 sDrive40i,X5,SERIES X5 SDRIVE40I,2021,46500.0,51000.0,0,SUV,Automatic,"3,000 - 3,999 cc",Zarqa
